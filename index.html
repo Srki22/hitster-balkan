@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="sr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hitster Balkan</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="card">
+      <div class="brand">HITSTER<br><span>BALKAN</span></div>
+      <div id="state" class="state">Učitavanje...</div>
+
+      <div id="player" class="player hidden">
+        <button id="playBtn" class="primary">Play</button>
+        <button id="revealBtn" class="secondary">Reveal</button>
+        <audio id="audio" preload="none"></audio>
+        <div id="external" class="external"></div>
+      </div>
+
+      <div id="answer" class="answer hidden">
+        <div class="artist" id="artist"></div>
+        <div class="title" id="title"></div>
+        <div class="year" id="year"></div>
+        <div class="meta" id="meta"></div>
+        <div class="links" id="links"></div>
+      </div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
