@@ -1,0 +1,3835 @@
+{
+  "slug": "balkan",
+  "name": "Hitster Balkan",
+  "version": "0.1",
+  "cards": [
+    {
+      "id": "HB001",
+      "deck": "balkan",
+      "artist": "Zdravko Čolić",
+      "title": "Ti si mi u krvi",
+      "year": 1984,
+      "category": "Klasici",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Zdravko+%C4%8Coli%C4%87+Ti+si+mi+u+krvi"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Zdravko+%C4%8Coli%C4%87+Ti+si+mi+u+krvi",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB002",
+      "deck": "balkan",
+      "artist": "Zdravko Čolić",
+      "title": "April u Beogradu",
+      "year": 1975,
+      "category": "Klasici",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Zdravko+%C4%8Coli%C4%87+April+u+Beogradu"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Zdravko+%C4%8Coli%C4%87+April+u+Beogradu",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB003",
+      "deck": "balkan",
+      "artist": "Zdravko Čolić",
+      "title": "Loše vino",
+      "year": 1978,
+      "category": "Klasici",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Zdravko+%C4%8Coli%C4%87+Lo%C5%A1e+vino"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Zdravko+%C4%8Coli%C4%87+Lo%C5%A1e+vino",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB004",
+      "deck": "balkan",
+      "artist": "Zdravko Čolić",
+      "title": "Produži dalje",
+      "year": 1977,
+      "category": "Klasici",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Zdravko+%C4%8Coli%C4%87+Produ%C5%BEi+dalje"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Zdravko+%C4%8Coli%C4%87+Produ%C5%BEi+dalje",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB005",
+      "deck": "balkan",
+      "artist": "Zdravko Čolić",
+      "title": "Gori vatra",
+      "year": 1973,
+      "category": "Klasici",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Zdravko+%C4%8Coli%C4%87+Gori+vatra"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Zdravko+%C4%8Coli%C4%87+Gori+vatra",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB006",
+      "deck": "balkan",
+      "artist": "Zdravko Čolić",
+      "title": "Čija je ono zvijezda",
+      "year": 1984,
+      "category": "Klasici",
+      "difficulty": "Srednje",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Zdravko+%C4%8Coli%C4%87+%C4%8Cija+je+ono+zvijezda"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Zdravko+%C4%8Coli%C4%87+%C4%8Cija+je+ono+zvijezda",
+        "local": ""
+      },
+      "notes": "Proveriti godinu"
+    },
+    {
+      "id": "HB007",
+      "deck": "balkan",
+      "artist": "Indexi",
+      "title": "Bacila je sve niz rijeku",
+      "year": 1978,
+      "category": "Klasici",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Indexi+Bacila+je+sve+niz+rijeku"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Indexi+Bacila+je+sve+niz+rijeku",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB008",
+      "deck": "balkan",
+      "artist": "Bijelo Dugme",
+      "title": "Selma",
+      "year": 1974,
+      "category": "Klasici",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Bijelo+Dugme+Selma"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Bijelo+Dugme+Selma",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB009",
+      "deck": "balkan",
+      "artist": "Bijelo Dugme",
+      "title": "Kad bi bio bijelo dugme",
+      "year": 1974,
+      "category": "Klasici",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Bijelo+Dugme+Kad+bi+bio+bijelo+dugme"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Bijelo+Dugme+Kad+bi+bio+bijelo+dugme",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB010",
+      "deck": "balkan",
+      "artist": "Smak",
+      "title": "Daire",
+      "year": 1975,
+      "category": "Klasici",
+      "difficulty": "Srednje",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Smak+Daire"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Smak+Daire",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB011",
+      "deck": "balkan",
+      "artist": "YU Grupa",
+      "title": "Crni leptir",
+      "year": 1979,
+      "category": "Klasici",
+      "difficulty": "Srednje",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=YU+Grupa+Crni+leptir"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=YU+Grupa+Crni+leptir",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB012",
+      "deck": "balkan",
+      "artist": "Time",
+      "title": "Za koji život treba da se rodim",
+      "year": 1975,
+      "category": "Klasici",
+      "difficulty": "Srednje",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Time+Za+koji+%C5%BEivot+treba+da+se+rodim"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Time+Za+koji+%C5%BEivot+treba+da+se+rodim",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB013",
+      "deck": "balkan",
+      "artist": "Oliver Dragojević",
+      "title": "Galeb i ja",
+      "year": 1975,
+      "category": "Klasici",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Oliver+Dragojevi%C4%87+Galeb+i+ja"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Oliver+Dragojevi%C4%87+Galeb+i+ja",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB014",
+      "deck": "balkan",
+      "artist": "Oliver Dragojević",
+      "title": "Skalinada",
+      "year": 1978,
+      "category": "Klasici",
+      "difficulty": "Srednje",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Oliver+Dragojevi%C4%87+Skalinada"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Oliver+Dragojevi%C4%87+Skalinada",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB015",
+      "deck": "balkan",
+      "artist": "Oliver Dragojević",
+      "title": "Cesarica",
+      "year": 1993,
+      "category": "Klasici",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Oliver+Dragojevi%C4%87+Cesarica"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Oliver+Dragojevi%C4%87+Cesarica",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB016",
+      "deck": "balkan",
+      "artist": "Oliver Dragojević",
+      "title": "Moj lipi anđele",
+      "year": 2000,
+      "category": "Klasici",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Oliver+Dragojevi%C4%87+Moj+lipi+an%C4%91ele"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Oliver+Dragojevi%C4%87+Moj+lipi+an%C4%91ele",
+        "local": ""
+      },
+      "notes": "Proveriti godinu singla"
+    },
+    {
+      "id": "HB017",
+      "deck": "balkan",
+      "artist": "Oliver Dragojević",
+      "title": "Trag u beskraju",
+      "year": 2002,
+      "category": "Klasici",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Oliver+Dragojevi%C4%87+Trag+u+beskraju"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Oliver+Dragojevi%C4%87+Trag+u+beskraju",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB018",
+      "deck": "balkan",
+      "artist": "Oliver Dragojević",
+      "title": "Kad mi dođeš ti",
+      "year": 2000,
+      "category": "Klasici",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Oliver+Dragojevi%C4%87+Kad+mi+do%C4%91e%C5%A1+ti"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Oliver+Dragojevi%C4%87+Kad+mi+do%C4%91e%C5%A1+ti",
+        "local": ""
+      },
+      "notes": "Proveriti godinu singla"
+    },
+    {
+      "id": "HB019",
+      "deck": "balkan",
+      "artist": "Kemal Monteno",
+      "title": "Zemljo moja",
+      "year": 1975,
+      "category": "Klasici",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Kemal+Monteno+Zemljo+moja"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Kemal+Monteno+Zemljo+moja",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB020",
+      "deck": "balkan",
+      "artist": "Arsen Dedić",
+      "title": "Kuća pored mora",
+      "year": 1969,
+      "category": "Klasici",
+      "difficulty": "Srednje",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Arsen+Dedi%C4%87+Ku%C4%87a+pored+mora"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Arsen+Dedi%C4%87+Ku%C4%87a+pored+mora",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB021",
+      "deck": "balkan",
+      "artist": "Leb i Sol",
+      "title": "Aber dojde Donke",
+      "year": 1978,
+      "category": "Klasici",
+      "difficulty": "Srednje",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Leb+i+Sol+Aber+dojde+Donke"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Leb+i+Sol+Aber+dojde+Donke",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB022",
+      "deck": "balkan",
+      "artist": "Josipa Lisac",
+      "title": "Danas sam luda",
+      "year": 1987,
+      "category": "Klasici",
+      "difficulty": "Srednje",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Josipa+Lisac+Danas+sam+luda"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Josipa+Lisac+Danas+sam+luda",
+        "local": ""
+      },
+      "notes": "Proveriti godinu"
+    },
+    {
+      "id": "HB023",
+      "deck": "balkan",
+      "artist": "Novi Fosili",
+      "title": "Diridonda",
+      "year": 1977,
+      "category": "Klasici",
+      "difficulty": "Srednje",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Novi+Fosili+Diridonda"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Novi+Fosili+Diridonda",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB024",
+      "deck": "balkan",
+      "artist": "Novi Fosili",
+      "title": "Za dobra stara vremena",
+      "year": 1986,
+      "category": "Klasici",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Novi+Fosili+Za+dobra+stara+vremena"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Novi+Fosili+Za+dobra+stara+vremena",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB025",
+      "deck": "balkan",
+      "artist": "Magazin",
+      "title": "Put putujem",
+      "year": 1984,
+      "category": "Klasici",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Magazin+Put+putujem"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Magazin+Put+putujem",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB026",
+      "deck": "balkan",
+      "artist": "Magazin",
+      "title": "Kokolo",
+      "year": 1983,
+      "category": "Klasici",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Magazin+Kokolo"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Magazin+Kokolo",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB027",
+      "deck": "balkan",
+      "artist": "Azra",
+      "title": "Balkan",
+      "year": 1982,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Azra+Balkan"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Azra+Balkan",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB028",
+      "deck": "balkan",
+      "artist": "Azra",
+      "title": "A šta da radim",
+      "year": 1982,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Azra+A+%C5%A1ta+da+radim"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Azra+A+%C5%A1ta+da+radim",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB029",
+      "deck": "balkan",
+      "artist": "Idoli",
+      "title": "Maljčiki",
+      "year": 1981,
+      "category": "80e",
+      "difficulty": "Srednje",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Idoli+Malj%C4%8Diki"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Idoli+Malj%C4%8Diki",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB030",
+      "deck": "balkan",
+      "artist": "Idoli",
+      "title": "Čokolada",
+      "year": 1983,
+      "category": "80e",
+      "difficulty": "Srednje",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Idoli+%C4%8Cokolada"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Idoli+%C4%8Cokolada",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB031",
+      "deck": "balkan",
+      "artist": "Haustor",
+      "title": "Moja prva ljubav",
+      "year": 1985,
+      "category": "80e",
+      "difficulty": "Srednje",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Haustor+Moja+prva+ljubav"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Haustor+Moja+prva+ljubav",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB032",
+      "deck": "balkan",
+      "artist": "Električni Orgazam",
+      "title": "Igra rokenrol cela Jugoslavija",
+      "year": 1988,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Elektri%C4%8Dni+Orgazam+Igra+rokenrol+cela+Jugoslavija"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Elektri%C4%8Dni+Orgazam+Igra+rokenrol+cela+Jugoslavija",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB033",
+      "deck": "balkan",
+      "artist": "EKV",
+      "title": "Par godina za nas",
+      "year": 1989,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=EKV+Par+godina+za+nas"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=EKV+Par+godina+za+nas",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB034",
+      "deck": "balkan",
+      "artist": "EKV",
+      "title": "Krug",
+      "year": 1990,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=EKV+Krug"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=EKV+Krug",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB035",
+      "deck": "balkan",
+      "artist": "Film",
+      "title": "Zamisli život u ritmu muzike za ples",
+      "year": 1981,
+      "category": "80e",
+      "difficulty": "Srednje",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Film+Zamisli+%C5%BEivot+u+ritmu+muzike+za+ples"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Film+Zamisli+%C5%BEivot+u+ritmu+muzike+za+ples",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB036",
+      "deck": "balkan",
+      "artist": "Bajaga",
+      "title": "Moji drugovi",
+      "year": 1989,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Bajaga+Moji+drugovi"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Bajaga+Moji+drugovi",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB037",
+      "deck": "balkan",
+      "artist": "Bajaga",
+      "title": "Sa druge strane jastuka",
+      "year": 1985,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Bajaga+Sa+druge+strane+jastuka"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Bajaga+Sa+druge+strane+jastuka",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB038",
+      "deck": "balkan",
+      "artist": "Bajaga",
+      "title": "Tišina",
+      "year": 1988,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Bajaga+Ti%C5%A1ina"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Bajaga+Ti%C5%A1ina",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB039",
+      "deck": "balkan",
+      "artist": "Bajaga",
+      "title": "Plavi safir",
+      "year": 1988,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Bajaga+Plavi+safir"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Bajaga+Plavi+safir",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB040",
+      "deck": "balkan",
+      "artist": "Bajaga",
+      "title": "Verujem ne verujem",
+      "year": 1988,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Bajaga+Verujem+ne+verujem"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Bajaga+Verujem+ne+verujem",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB041",
+      "deck": "balkan",
+      "artist": "Bajaga",
+      "title": "Darja",
+      "year": 2020,
+      "category": "Novo",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Bajaga+Darja"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Bajaga+Darja",
+        "local": ""
+      },
+      "notes": "Film/serija Hotel Beograd/Balkan - proveriti naslov"
+    },
+    {
+      "id": "HB042",
+      "deck": "balkan",
+      "artist": "Bajaga",
+      "title": "220 u voltima",
+      "year": 1985,
+      "category": "80e",
+      "difficulty": "Srednje",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Bajaga+220+u+voltima"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Bajaga+220+u+voltima",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB043",
+      "deck": "balkan",
+      "artist": "Bajaga",
+      "title": "Ruski voz",
+      "year": 1986,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Bajaga+Ruski+voz"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Bajaga+Ruski+voz",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB044",
+      "deck": "balkan",
+      "artist": "Bajaga",
+      "title": "Godine prolaze",
+      "year": 1988,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Bajaga+Godine+prolaze"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Bajaga+Godine+prolaze",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB045",
+      "deck": "balkan",
+      "artist": "Riblja Čorba",
+      "title": "Dva dinara druže",
+      "year": 1987,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Riblja+%C4%8Corba+Dva+dinara+dru%C5%BEe"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Riblja+%C4%8Corba+Dva+dinara+dru%C5%BEe",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB046",
+      "deck": "balkan",
+      "artist": "Denis & Denis",
+      "title": "Program tvog kompjutera",
+      "year": 1984,
+      "category": "80e",
+      "difficulty": "Srednje",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Denis+%26+Denis+Program+tvog+kompjutera"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Denis+%26+Denis+Program+tvog+kompjutera",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB047",
+      "deck": "balkan",
+      "artist": "Denis & Denis",
+      "title": "Ja sam lažljiva",
+      "year": 1985,
+      "category": "80e",
+      "difficulty": "Srednje",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Denis+%26+Denis+Ja+sam+la%C5%BEljiva"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Denis+%26+Denis+Ja+sam+la%C5%BEljiva",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB048",
+      "deck": "balkan",
+      "artist": "Plavi Orkestar",
+      "title": "Suada",
+      "year": 1985,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Plavi+Orkestar+Suada"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Plavi+Orkestar+Suada",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB049",
+      "deck": "balkan",
+      "artist": "Plavi Orkestar",
+      "title": "Bolje biti pijan nego star",
+      "year": 1986,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Plavi+Orkestar+Bolje+biti+pijan+nego+star"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Plavi+Orkestar+Bolje+biti+pijan+nego+star",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB050",
+      "deck": "balkan",
+      "artist": "Plavi Orkestar",
+      "title": "Kad mi kažeš paša",
+      "year": 1985,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Plavi+Orkestar+Kad+mi+ka%C5%BEe%C5%A1+pa%C5%A1a"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Plavi+Orkestar+Kad+mi+ka%C5%BEe%C5%A1+pa%C5%A1a",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB051",
+      "deck": "balkan",
+      "artist": "Plavi Orkestar",
+      "title": "Kaja",
+      "year": 1987,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Plavi+Orkestar+Kaja"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Plavi+Orkestar+Kaja",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB052",
+      "deck": "balkan",
+      "artist": "Crvena Jabuka",
+      "title": "Dirlija",
+      "year": 1986,
+      "category": "80e/90e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Crvena+Jabuka+Dirlija"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Crvena+Jabuka+Dirlija",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB053",
+      "deck": "balkan",
+      "artist": "Crvena Jabuka",
+      "title": "Tugo nesrećo",
+      "year": 1993,
+      "category": "90e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Crvena+Jabuka+Tugo+nesre%C4%87o"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Crvena+Jabuka+Tugo+nesre%C4%87o",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB054",
+      "deck": "balkan",
+      "artist": "Crvena Jabuka",
+      "title": "Ima nešto od srca do srca",
+      "year": 1986,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Crvena+Jabuka+Ima+ne%C5%A1to+od+srca+do+srca"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Crvena+Jabuka+Ima+ne%C5%A1to+od+srca+do+srca",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB055",
+      "deck": "balkan",
+      "artist": "Crvena Jabuka",
+      "title": "Nekako s proljeća",
+      "year": 1991,
+      "category": "90e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Crvena+Jabuka+Nekako+s+prolje%C4%87a"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Crvena+Jabuka+Nekako+s+prolje%C4%87a",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB056",
+      "deck": "balkan",
+      "artist": "Crvena Jabuka",
+      "title": "To mi radi",
+      "year": 1995,
+      "category": "90e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Crvena+Jabuka+To+mi+radi"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Crvena+Jabuka+To+mi+radi",
+        "local": ""
+      },
+      "notes": "Proveriti godinu"
+    },
+    {
+      "id": "HB057",
+      "deck": "balkan",
+      "artist": "Crvena Jabuka",
+      "title": "Volio bih da si tu",
+      "year": 1991,
+      "category": "90e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Crvena+Jabuka+Volio+bih+da+si+tu"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Crvena+Jabuka+Volio+bih+da+si+tu",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB058",
+      "deck": "balkan",
+      "artist": "Crvena Jabuka",
+      "title": "Zovu nas ulice",
+      "year": 1991,
+      "category": "90e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Crvena+Jabuka+Zovu+nas+ulice"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Crvena+Jabuka+Zovu+nas+ulice",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB059",
+      "deck": "balkan",
+      "artist": "Zabranjeno Pušenje",
+      "title": "Zenica Blues",
+      "year": 1984,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Zabranjeno+Pu%C5%A1enje+Zenica+Blues"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Zabranjeno+Pu%C5%A1enje+Zenica+Blues",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB060",
+      "deck": "balkan",
+      "artist": "Zabranjeno Pušenje",
+      "title": "Pišonja i Žuga",
+      "year": 1985,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Zabranjeno+Pu%C5%A1enje+Pi%C5%A1onja+i+%C5%BDuga"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Zabranjeno+Pu%C5%A1enje+Pi%C5%A1onja+i+%C5%BDuga",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB061",
+      "deck": "balkan",
+      "artist": "Zabranjeno Pušenje",
+      "title": "Fikreta",
+      "year": 1987,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Zabranjeno+Pu%C5%A1enje+Fikreta"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Zabranjeno+Pu%C5%A1enje+Fikreta",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB062",
+      "deck": "balkan",
+      "artist": "Galija",
+      "title": "Digni ruku",
+      "year": 1986,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Galija+Digni+ruku"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Galija+Digni+ruku",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB063",
+      "deck": "balkan",
+      "artist": "Galija",
+      "title": "Dodirni me",
+      "year": 1989,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Galija+Dodirni+me"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Galija+Dodirni+me",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB064",
+      "deck": "balkan",
+      "artist": "Galija",
+      "title": "Da li si spavala",
+      "year": 1991,
+      "category": "90e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Galija+Da+li+si+spavala"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Galija+Da+li+si+spavala",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB065",
+      "deck": "balkan",
+      "artist": "Galija",
+      "title": "Na tvojim usnama",
+      "year": 1994,
+      "category": "90e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Galija+Na+tvojim+usnama"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Galija+Na+tvojim+usnama",
+        "local": ""
+      },
+      "notes": "Proveriti godinu"
+    },
+    {
+      "id": "HB066",
+      "deck": "balkan",
+      "artist": "Galija",
+      "title": "Još uvek sanjam",
+      "year": 1989,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Galija+Jo%C5%A1+uvek+sanjam"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Galija+Jo%C5%A1+uvek+sanjam",
+        "local": ""
+      },
+      "notes": "Proveriti godinu"
+    },
+    {
+      "id": "HB067",
+      "deck": "balkan",
+      "artist": "Kerber",
+      "title": "Seobe",
+      "year": 1986,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Kerber+Seobe"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Kerber+Seobe",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB068",
+      "deck": "balkan",
+      "artist": "Kerber",
+      "title": "Ratne igre",
+      "year": 1986,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Kerber+Ratne+igre"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Kerber+Ratne+igre",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB069",
+      "deck": "balkan",
+      "artist": "Parni Valjak",
+      "title": "Uhvati ritam",
+      "year": 1984,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Parni+Valjak+Uhvati+ritam"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Parni+Valjak+Uhvati+ritam",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB070",
+      "deck": "balkan",
+      "artist": "Parni Valjak",
+      "title": "Sve još miriše na nju",
+      "year": 1994,
+      "category": "90e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Parni+Valjak+Sve+jo%C5%A1+miri%C5%A1e+na+nju"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Parni+Valjak+Sve+jo%C5%A1+miri%C5%A1e+na+nju",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB071",
+      "deck": "balkan",
+      "artist": "Đorđe Balašević",
+      "title": "Priča o Vasi Ladačkom",
+      "year": 1987,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=%C4%90or%C4%91e+Bala%C5%A1evi%C4%87+Pri%C4%8Da+o+Vasi+Lada%C4%8Dkom"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=%C4%90or%C4%91e+Bala%C5%A1evi%C4%87+Pri%C4%8Da+o+Vasi+Lada%C4%8Dkom",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB072",
+      "deck": "balkan",
+      "artist": "Đorđe Balašević",
+      "title": "Ne lomite mi bagrenje",
+      "year": 1986,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=%C4%90or%C4%91e+Bala%C5%A1evi%C4%87+Ne+lomite+mi+bagrenje"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=%C4%90or%C4%91e+Bala%C5%A1evi%C4%87+Ne+lomite+mi+bagrenje",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB073",
+      "deck": "balkan",
+      "artist": "Đorđe Balašević",
+      "title": "D-moll",
+      "year": 1996,
+      "category": "90e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=%C4%90or%C4%91e+Bala%C5%A1evi%C4%87+D-moll"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=%C4%90or%C4%91e+Bala%C5%A1evi%C4%87+D-moll",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB074",
+      "deck": "balkan",
+      "artist": "Đorđe Balašević",
+      "title": "Neki novi klinci",
+      "year": 1987,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=%C4%90or%C4%91e+Bala%C5%A1evi%C4%87+Neki+novi+klinci"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=%C4%90or%C4%91e+Bala%C5%A1evi%C4%87+Neki+novi+klinci",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB075",
+      "deck": "balkan",
+      "artist": "Đorđe Balašević",
+      "title": "Računajte na nas",
+      "year": 1978,
+      "category": "70e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=%C4%90or%C4%91e+Bala%C5%A1evi%C4%87+Ra%C4%8Dunajte+na+nas"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=%C4%90or%C4%91e+Bala%C5%A1evi%C4%87+Ra%C4%8Dunajte+na+nas",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB076",
+      "deck": "balkan",
+      "artist": "Đorđe Balašević",
+      "title": "Boža zvani Pub",
+      "year": 1982,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=%C4%90or%C4%91e+Bala%C5%A1evi%C4%87+Bo%C5%BEa+zvani+Pub"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=%C4%90or%C4%91e+Bala%C5%A1evi%C4%87+Bo%C5%BEa+zvani+Pub",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB077",
+      "deck": "balkan",
+      "artist": "Đorđe Balašević",
+      "title": "Odlazi cirkus",
+      "year": 1980,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=%C4%90or%C4%91e+Bala%C5%A1evi%C4%87+Odlazi+cirkus"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=%C4%90or%C4%91e+Bala%C5%A1evi%C4%87+Odlazi+cirkus",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB078",
+      "deck": "balkan",
+      "artist": "Đorđe Balašević",
+      "title": "Jesen stiže dunjo moja",
+      "year": 1986,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=%C4%90or%C4%91e+Bala%C5%A1evi%C4%87+Jesen+sti%C5%BEe+dunjo+moja"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=%C4%90or%C4%91e+Bala%C5%A1evi%C4%87+Jesen+sti%C5%BEe+dunjo+moja",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB079",
+      "deck": "balkan",
+      "artist": "Đorđe Balašević",
+      "title": "Živeti slobodno",
+      "year": 1996,
+      "category": "90e",
+      "difficulty": "Srednje",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=%C4%90or%C4%91e+Bala%C5%A1evi%C4%87+%C5%BDiveti+slobodno"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=%C4%90or%C4%91e+Bala%C5%A1evi%C4%87+%C5%BDiveti+slobodno",
+        "local": ""
+      },
+      "notes": "Proveriti godinu"
+    },
+    {
+      "id": "HB080",
+      "deck": "balkan",
+      "artist": "Prljavo Kazalište",
+      "title": "Marina",
+      "year": 1984,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Prljavo+Kazali%C5%A1te+Marina"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Prljavo+Kazali%C5%A1te+Marina",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB081",
+      "deck": "balkan",
+      "artist": "Prljavo Kazalište",
+      "title": "Heroj ulice",
+      "year": 1981,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Prljavo+Kazali%C5%A1te+Heroj+ulice"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Prljavo+Kazali%C5%A1te+Heroj+ulice",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB082",
+      "deck": "balkan",
+      "artist": "Prljavo Kazalište",
+      "title": "Mojoj majci",
+      "year": 1988,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Prljavo+Kazali%C5%A1te+Mojoj+majci"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Prljavo+Kazali%C5%A1te+Mojoj+majci",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB083",
+      "deck": "balkan",
+      "artist": "Prljavo Kazalište",
+      "title": "Ruža hrvatska",
+      "year": 1989,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Prljavo+Kazali%C5%A1te+Ru%C5%BEa+hrvatska"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Prljavo+Kazali%C5%A1te+Ru%C5%BEa+hrvatska",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB084",
+      "deck": "balkan",
+      "artist": "Prljavo Kazalište",
+      "title": "Sve je lako kad si mlad",
+      "year": 1983,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Prljavo+Kazali%C5%A1te+Sve+je+lako+kad+si+mlad"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Prljavo+Kazali%C5%A1te+Sve+je+lako+kad+si+mlad",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB085",
+      "deck": "balkan",
+      "artist": "Divlje Jagode",
+      "title": "Motori",
+      "year": 1982,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Divlje+Jagode+Motori"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Divlje+Jagode+Motori",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB086",
+      "deck": "balkan",
+      "artist": "Divlje Jagode",
+      "title": "Jedina moja",
+      "year": 1983,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Divlje+Jagode+Jedina+moja"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Divlje+Jagode+Jedina+moja",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB087",
+      "deck": "balkan",
+      "artist": "Alisa",
+      "title": "Sanja",
+      "year": 1985,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Alisa+Sanja"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Alisa+Sanja",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB088",
+      "deck": "balkan",
+      "artist": "Aerodrom",
+      "title": "Fratello",
+      "year": 1988,
+      "category": "80e",
+      "difficulty": "Srednje",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Aerodrom+Fratello"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Aerodrom+Fratello",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB089",
+      "deck": "balkan",
+      "artist": "Van Gogh",
+      "title": "Neko te ima noćas",
+      "year": 1998,
+      "category": "90e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Van+Gogh+Neko+te+ima+no%C4%87as"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Van+Gogh+Neko+te+ima+no%C4%87as",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB090",
+      "deck": "balkan",
+      "artist": "Van Gogh",
+      "title": "Klatno",
+      "year": 1999,
+      "category": "90e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Van+Gogh+Klatno"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Van+Gogh+Klatno",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB091",
+      "deck": "balkan",
+      "artist": "Van Gogh",
+      "title": "Tragovi prošlosti",
+      "year": 1998,
+      "category": "90e",
+      "difficulty": "Srednje",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Van+Gogh+Tragovi+pro%C5%A1losti"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Van+Gogh+Tragovi+pro%C5%A1losti",
+        "local": ""
+      },
+      "notes": "Proveriti godinu"
+    },
+    {
+      "id": "HB092",
+      "deck": "balkan",
+      "artist": "Van Gogh",
+      "title": "Anđele moj brate",
+      "year": 1999,
+      "category": "90e",
+      "difficulty": "Srednje",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Van+Gogh+An%C4%91ele+moj+brate"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Van+Gogh+An%C4%91ele+moj+brate",
+        "local": ""
+      },
+      "notes": "Proveriti godinu"
+    },
+    {
+      "id": "HB093",
+      "deck": "balkan",
+      "artist": "Duck",
+      "title": "Dačo volim te",
+      "year": 1995,
+      "category": "90e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Duck+Da%C4%8Do+volim+te"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Duck+Da%C4%8Do+volim+te",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB094",
+      "deck": "balkan",
+      "artist": "Tap 011",
+      "title": "Pekara",
+      "year": 1996,
+      "category": "90e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Tap+011+Pekara"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Tap+011+Pekara",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB095",
+      "deck": "balkan",
+      "artist": "Tap 011",
+      "title": "Kapetan Laza Matić",
+      "year": 1996,
+      "category": "90e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Tap+011+Kapetan+Laza+Mati%C4%87"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Tap+011+Kapetan+Laza+Mati%C4%87",
+        "local": ""
+      },
+      "notes": "Proveriti godinu"
+    },
+    {
+      "id": "HB096",
+      "deck": "balkan",
+      "artist": "ET",
+      "title": "Tek je 12 sati",
+      "year": 1993,
+      "category": "90e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=ET+Tek+je+12+sati"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=ET+Tek+je+12+sati",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB097",
+      "deck": "balkan",
+      "artist": "ET",
+      "title": "Da ti nisam bila dovoljna",
+      "year": 1994,
+      "category": "90e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=ET+Da+ti+nisam+bila+dovoljna"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=ET+Da+ti+nisam+bila+dovoljna",
+        "local": ""
+      },
+      "notes": "Proveriti godinu"
+    },
+    {
+      "id": "HB098",
+      "deck": "balkan",
+      "artist": "K2",
+      "title": "Malo soula",
+      "year": 1995,
+      "category": "90e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=K2+Malo+soula"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=K2+Malo+soula",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB099",
+      "deck": "balkan",
+      "artist": "Colonia",
+      "title": "Sve oko mene je grijeh",
+      "year": 1998,
+      "category": "90e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Colonia+Sve+oko+mene+je+grijeh"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Colonia+Sve+oko+mene+je+grijeh",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB100",
+      "deck": "balkan",
+      "artist": "Colonia",
+      "title": "Oduzimaš mi dah",
+      "year": 1997,
+      "category": "90e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Colonia+Oduzima%C5%A1+mi+dah"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Colonia+Oduzima%C5%A1+mi+dah",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB101",
+      "deck": "balkan",
+      "artist": "Colonia",
+      "title": "Plamen od ljubavi",
+      "year": 1999,
+      "category": "90e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Colonia+Plamen+od+ljubavi"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Colonia+Plamen+od+ljubavi",
+        "local": ""
+      },
+      "notes": "Proveriti godinu"
+    },
+    {
+      "id": "HB102",
+      "deck": "balkan",
+      "artist": "Dino Merlin",
+      "title": "Godinama",
+      "year": 1995,
+      "category": "90e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Dino+Merlin+Godinama"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Dino+Merlin+Godinama",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB103",
+      "deck": "balkan",
+      "artist": "Dino Merlin",
+      "title": "Kad si rekla da me voliš",
+      "year": 2000,
+      "category": "2000e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Dino+Merlin+Kad+si+rekla+da+me+voli%C5%A1"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Dino+Merlin+Kad+si+rekla+da+me+voli%C5%A1",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB104",
+      "deck": "balkan",
+      "artist": "Dino Merlin",
+      "title": "Kad zamirišu jorgovani",
+      "year": 1988,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Dino+Merlin+Kad+zamiri%C5%A1u+jorgovani"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Dino+Merlin+Kad+zamiri%C5%A1u+jorgovani",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB105",
+      "deck": "balkan",
+      "artist": "Dino Merlin",
+      "title": "Smijehom strah pokrijem",
+      "year": 2004,
+      "category": "2000e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Dino+Merlin+Smijehom+strah+pokrijem"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Dino+Merlin+Smijehom+strah+pokrijem",
+        "local": ""
+      },
+      "notes": "Proveriti godinu"
+    },
+    {
+      "id": "HB106",
+      "deck": "balkan",
+      "artist": "Dino Merlin",
+      "title": "Deset mlađa",
+      "year": 2004,
+      "category": "2000e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Dino+Merlin+Deset+mla%C4%91a"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Dino+Merlin+Deset+mla%C4%91a",
+        "local": ""
+      },
+      "notes": "Proveriti godinu"
+    },
+    {
+      "id": "HB107",
+      "deck": "balkan",
+      "artist": "Dino Merlin",
+      "title": "Sve je laž",
+      "year": 2000,
+      "category": "2000e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Dino+Merlin+Sve+je+la%C5%BE"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Dino+Merlin+Sve+je+la%C5%BE",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB108",
+      "deck": "balkan",
+      "artist": "Hari Mata Hari",
+      "title": "Ja nemam snage da te ne volim",
+      "year": 1998,
+      "category": "90e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Hari+Mata+Hari+Ja+nemam+snage+da+te+ne+volim"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Hari+Mata+Hari+Ja+nemam+snage+da+te+ne+volim",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB109",
+      "deck": "balkan",
+      "artist": "Hari Mata Hari",
+      "title": "Lejla",
+      "year": 2006,
+      "category": "2000e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Hari+Mata+Hari+Lejla"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Hari+Mata+Hari+Lejla",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB110",
+      "deck": "balkan",
+      "artist": "Hari Mata Hari",
+      "title": "Strah me da te volim",
+      "year": 1991,
+      "category": "90e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Hari+Mata+Hari+Strah+me+da+te+volim"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Hari+Mata+Hari+Strah+me+da+te+volim",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB111",
+      "deck": "balkan",
+      "artist": "Hari Mata Hari",
+      "title": "Kao domine",
+      "year": 1990,
+      "category": "90e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Hari+Mata+Hari+Kao+domine"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Hari+Mata+Hari+Kao+domine",
+        "local": ""
+      },
+      "notes": "Proveriti godinu"
+    },
+    {
+      "id": "HB112",
+      "deck": "balkan",
+      "artist": "Kuguars",
+      "title": "Zidareva ljubav",
+      "year": 1990,
+      "category": "90e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Kuguars+Zidareva+ljubav"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Kuguars+Zidareva+ljubav",
+        "local": ""
+      },
+      "notes": "Proveriti godinu"
+    },
+    {
+      "id": "HB113",
+      "deck": "balkan",
+      "artist": "Kuguars",
+      "title": "Dejo majstore",
+      "year": 1990,
+      "category": "90e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Kuguars+Dejo+majstore"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Kuguars+Dejo+majstore",
+        "local": ""
+      },
+      "notes": "Proveriti godinu"
+    },
+    {
+      "id": "HB114",
+      "deck": "balkan",
+      "artist": "Kuguars",
+      "title": "Jagnjeća balada",
+      "year": 1990,
+      "category": "90e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Kuguars+Jagnje%C4%87a+balada"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Kuguars+Jagnje%C4%87a+balada",
+        "local": ""
+      },
+      "notes": "Proveriti godinu"
+    },
+    {
+      "id": "HB115",
+      "deck": "balkan",
+      "artist": "Kuguars",
+      "title": "Bluz plavih bluza",
+      "year": 1990,
+      "category": "90e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Kuguars+Bluz+plavih+bluza"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Kuguars+Bluz+plavih+bluza",
+        "local": ""
+      },
+      "notes": "Proveriti godinu"
+    },
+    {
+      "id": "HB116",
+      "deck": "balkan",
+      "artist": "Neverne Bebe",
+      "title": "Tužna pesma",
+      "year": 1999,
+      "category": "90e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Neverne+Bebe+Tu%C5%BEna+pesma"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Neverne+Bebe+Tu%C5%BEna+pesma",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB117",
+      "deck": "balkan",
+      "artist": "Darkwood Dub",
+      "title": "Život počinje u 30-oj",
+      "year": 1997,
+      "category": "90e",
+      "difficulty": "Srednje",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Darkwood+Dub+%C5%BDivot+po%C4%8Dinje+u+30-oj"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Darkwood+Dub+%C5%BDivot+po%C4%8Dinje+u+30-oj",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB118",
+      "deck": "balkan",
+      "artist": "Toše Proeski",
+      "title": "Čija si",
+      "year": 2004,
+      "category": "2000e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=To%C5%A1e+Proeski+%C4%8Cija+si"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=To%C5%A1e+Proeski+%C4%8Cija+si",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB119",
+      "deck": "balkan",
+      "artist": "Toše Proeski",
+      "title": "Pratim te",
+      "year": 2005,
+      "category": "2000e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=To%C5%A1e+Proeski+Pratim+te"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=To%C5%A1e+Proeski+Pratim+te",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB120",
+      "deck": "balkan",
+      "artist": "Toše Proeski",
+      "title": "Igra bez granica",
+      "year": 2007,
+      "category": "2000e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=To%C5%A1e+Proeski+Igra+bez+granica"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=To%C5%A1e+Proeski+Igra+bez+granica",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB121",
+      "deck": "balkan",
+      "artist": "Toše Proeski",
+      "title": "Još i danas zamiriše trešnja",
+      "year": 2004,
+      "category": "2000e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=To%C5%A1e+Proeski+Jo%C5%A1+i+danas+zamiri%C5%A1e+tre%C5%A1nja"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=To%C5%A1e+Proeski+Jo%C5%A1+i+danas+zamiri%C5%A1e+tre%C5%A1nja",
+        "local": ""
+      },
+      "notes": "Proveriti godinu"
+    },
+    {
+      "id": "HB122",
+      "deck": "balkan",
+      "artist": "Toše Proeski",
+      "title": "Veži me za sebe",
+      "year": 2007,
+      "category": "2000e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=To%C5%A1e+Proeski+Ve%C5%BEi+me+za+sebe"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=To%C5%A1e+Proeski+Ve%C5%BEi+me+za+sebe",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB123",
+      "deck": "balkan",
+      "artist": "Toše Proeski",
+      "title": "Poljsko cvijeće",
+      "year": 2004,
+      "category": "2000e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=To%C5%A1e+Proeski+Poljsko+cvije%C4%87e"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=To%C5%A1e+Proeski+Poljsko+cvije%C4%87e",
+        "local": ""
+      },
+      "notes": "Proveriti godinu"
+    },
+    {
+      "id": "HB124",
+      "deck": "balkan",
+      "artist": "Toše Proeski",
+      "title": "Srce nije kamen",
+      "year": 2006,
+      "category": "2000e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=To%C5%A1e+Proeski+Srce+nije+kamen"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=To%C5%A1e+Proeski+Srce+nije+kamen",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB125",
+      "deck": "balkan",
+      "artist": "Massimo",
+      "title": "Stranac u noći",
+      "year": 2004,
+      "category": "2000e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Massimo+Stranac+u+no%C4%87i"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Massimo+Stranac+u+no%C4%87i",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB126",
+      "deck": "balkan",
+      "artist": "Urban",
+      "title": "Mjesto za mene",
+      "year": 2004,
+      "category": "2000e",
+      "difficulty": "Srednje",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Urban+Mjesto+za+mene"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Urban+Mjesto+za+mene",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB127",
+      "deck": "balkan",
+      "artist": "Hladno Pivo",
+      "title": "Konobar",
+      "year": 2007,
+      "category": "2000e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Hladno+Pivo+Konobar"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Hladno+Pivo+Konobar",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB128",
+      "deck": "balkan",
+      "artist": "Edo Maajka",
+      "title": "Prikaze",
+      "year": 2004,
+      "category": "2000e",
+      "difficulty": "Srednje",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Edo+Maajka+Prikaze"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Edo+Maajka+Prikaze",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB129",
+      "deck": "balkan",
+      "artist": "Dubioza Kolektiv",
+      "title": "Kažu",
+      "year": 2013,
+      "category": "2010e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Dubioza+Kolektiv+Ka%C5%BEu"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Dubioza+Kolektiv+Ka%C5%BEu",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB130",
+      "deck": "balkan",
+      "artist": "S.A.R.S.",
+      "title": "Lutka",
+      "year": 2011,
+      "category": "2010e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=S.A.R.S.+Lutka"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=S.A.R.S.+Lutka",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB131",
+      "deck": "balkan",
+      "artist": "Elemental",
+      "title": "Iz dana u dan",
+      "year": 2012,
+      "category": "2010e",
+      "difficulty": "Srednje",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Elemental+Iz+dana+u+dan"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Elemental+Iz+dana+u+dan",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB132",
+      "deck": "balkan",
+      "artist": "Buč Kesidi",
+      "title": "Nema ljubavi u klubu",
+      "year": 2019,
+      "category": "2010e",
+      "difficulty": "Srednje",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Bu%C4%8D+Kesidi+Nema+ljubavi+u+klubu"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Bu%C4%8D+Kesidi+Nema+ljubavi+u+klubu",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB133",
+      "deck": "balkan",
+      "artist": "Vojko V",
+      "title": "Ne može",
+      "year": 2018,
+      "category": "2010e",
+      "difficulty": "Srednje",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Vojko+V+Ne+mo%C5%BEe"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Vojko+V+Ne+mo%C5%BEe",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB134",
+      "deck": "balkan",
+      "artist": "Konstrakta",
+      "title": "In corpore sano",
+      "year": 2022,
+      "category": "2020e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Konstrakta+In+corpore+sano"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Konstrakta+In+corpore+sano",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB135",
+      "deck": "balkan",
+      "artist": "Zoster",
+      "title": "Ko je jamio",
+      "year": 2023,
+      "category": "2020e",
+      "difficulty": "Srednje",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Zoster+Ko+je+jamio"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Zoster+Ko+je+jamio",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB136",
+      "deck": "balkan",
+      "artist": "Joker Out",
+      "title": "Carpe Diem",
+      "year": 2023,
+      "category": "2020e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Joker+Out+Carpe+Diem"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Joker+Out+Carpe+Diem",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB137",
+      "deck": "balkan",
+      "artist": "Vampiri",
+      "title": "Be-be",
+      "year": 1992,
+      "category": "Film/TV",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Vampiri+Be-be"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Vampiri+Be-be",
+        "local": ""
+      },
+      "notes": "Mi nismo anđeli"
+    },
+    {
+      "id": "HB138",
+      "deck": "balkan",
+      "artist": "Vampiri",
+      "title": "Subota uveče",
+      "year": 1992,
+      "category": "90e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Vampiri+Subota+uve%C4%8De"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Vampiri+Subota+uve%C4%8De",
+        "local": ""
+      },
+      "notes": "Proveriti godinu"
+    },
+    {
+      "id": "HB139",
+      "deck": "balkan",
+      "artist": "Oliver Mandić",
+      "title": "Ljuljaj me nežno",
+      "year": 1981,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Oliver+Mandi%C4%87+Ljuljaj+me+ne%C5%BEno"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Oliver+Mandi%C4%87+Ljuljaj+me+ne%C5%BEno",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB140",
+      "deck": "balkan",
+      "artist": "Oliver Mandić",
+      "title": "Smejem se a plakao bih",
+      "year": 1984,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Oliver+Mandi%C4%87+Smejem+se+a+plakao+bih"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Oliver+Mandi%C4%87+Smejem+se+a+plakao+bih",
+        "local": ""
+      },
+      "notes": "Proveriti godinu"
+    },
+    {
+      "id": "HB141",
+      "deck": "balkan",
+      "artist": "Oliver Mandić",
+      "title": "Bobane",
+      "year": 1985,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Oliver+Mandi%C4%87+Bobane"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Oliver+Mandi%C4%87+Bobane",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB142",
+      "deck": "balkan",
+      "artist": "Bebi Dol",
+      "title": "Mustafa",
+      "year": 1981,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Bebi+Dol+Mustafa"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Bebi+Dol+Mustafa",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB143",
+      "deck": "balkan",
+      "artist": "Bebi Dol",
+      "title": "Rudi",
+      "year": 1983,
+      "category": "80e",
+      "difficulty": "Srednje",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Bebi+Dol+Rudi"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Bebi+Dol+Rudi",
+        "local": ""
+      },
+      "notes": "Proveriti godinu"
+    },
+    {
+      "id": "HB144",
+      "deck": "balkan",
+      "artist": "Dado Topić i Slađana Milošević",
+      "title": "Princeza",
+      "year": 1984,
+      "category": "80e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Dado+Topi%C4%87+i+Sla%C4%91ana+Milo%C5%A1evi%C4%87+Princeza"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Dado+Topi%C4%87+i+Sla%C4%91ana+Milo%C5%A1evi%C4%87+Princeza",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB145",
+      "deck": "balkan",
+      "artist": "Funky G",
+      "title": "Napraviću lom",
+      "year": 1997,
+      "category": "90e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Funky+G+Napravi%C4%87u+lom"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Funky+G+Napravi%C4%87u+lom",
+        "local": ""
+      },
+      "notes": "Proveriti godinu"
+    },
+    {
+      "id": "HB146",
+      "deck": "balkan",
+      "artist": "Funky G",
+      "title": "Samo u snu",
+      "year": 1996,
+      "category": "90e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Funky+G+Samo+u+snu"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Funky+G+Samo+u+snu",
+        "local": ""
+      },
+      "notes": "Proveriti godinu"
+    },
+    {
+      "id": "HB147",
+      "deck": "balkan",
+      "artist": "Beat Street",
+      "title": "Opsesija",
+      "year": 1995,
+      "category": "90e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Beat+Street+Opsesija"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Beat+Street+Opsesija",
+        "local": ""
+      },
+      "notes": "Proveriti godinu"
+    },
+    {
+      "id": "HB148",
+      "deck": "balkan",
+      "artist": "Boris Novković",
+      "title": "Tamara",
+      "year": 1995,
+      "category": "90e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Boris+Novkovi%C4%87+Tamara"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Boris+Novkovi%C4%87+Tamara",
+        "local": ""
+      },
+      "notes": "Proveriti godinu"
+    },
+    {
+      "id": "HB149",
+      "deck": "balkan",
+      "artist": "Dr Iggy",
+      "title": "Oči boje duge",
+      "year": 1995,
+      "category": "90e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Dr+Iggy+O%C4%8Di+boje+duge"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Dr+Iggy+O%C4%8Di+boje+duge",
+        "local": ""
+      },
+      "notes": ""
+    },
+    {
+      "id": "HB150",
+      "deck": "balkan",
+      "artist": "Moby Dick",
+      "title": "Kralj kokaina",
+      "year": 1997,
+      "category": "90e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Moby+Dick+Kralj+kokaina"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Moby+Dick+Kralj+kokaina",
+        "local": ""
+      },
+      "notes": "Proveriti godinu"
+    },
+    {
+      "id": "HB151",
+      "deck": "balkan",
+      "artist": "Twins",
+      "title": "Plačem",
+      "year": 1997,
+      "category": "90e",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Twins+Pla%C4%8Dem"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Twins+Pla%C4%8Dem",
+        "local": ""
+      },
+      "notes": "Proveriti godinu"
+    },
+    {
+      "id": "HB152",
+      "deck": "balkan",
+      "artist": "Ko to tamo peva",
+      "title": "Za Beograd",
+      "year": 1980,
+      "category": "Film/TV",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Ko+to+tamo+peva+Za+Beograd"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Ko+to+tamo+peva+Za+Beograd",
+        "local": ""
+      },
+      "notes": "Film godina"
+    },
+    {
+      "id": "HB153",
+      "deck": "balkan",
+      "artist": "Balkan ekspres",
+      "title": "Balkan ekspres",
+      "year": 1983,
+      "category": "Film/TV",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Balkan+ekspres+Balkan+ekspres"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Balkan+ekspres+Balkan+ekspres",
+        "local": ""
+      },
+      "notes": "Film godina"
+    },
+    {
+      "id": "HB154",
+      "deck": "balkan",
+      "artist": "Vruć vetar",
+      "title": "A sad adio",
+      "year": 1980,
+      "category": "Film/TV",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Vru%C4%87+vetar+A+sad+adio"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Vru%C4%87+vetar+A+sad+adio",
+        "local": ""
+      },
+      "notes": "Serija godina"
+    },
+    {
+      "id": "HB155",
+      "deck": "balkan",
+      "artist": "Grlom u jagode",
+      "title": "Tema",
+      "year": 1975,
+      "category": "Film/TV",
+      "difficulty": "Srednje",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Grlom+u+jagode+Tema"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Grlom+u+jagode+Tema",
+        "local": ""
+      },
+      "notes": "Serija godina"
+    },
+    {
+      "id": "HB156",
+      "deck": "balkan",
+      "artist": "Bolji život",
+      "title": "Tema",
+      "year": 1987,
+      "category": "Film/TV",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Bolji+%C5%BEivot+Tema"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Bolji+%C5%BEivot+Tema",
+        "local": ""
+      },
+      "notes": "Serija godina"
+    },
+    {
+      "id": "HB157",
+      "deck": "balkan",
+      "artist": "Otpisani",
+      "title": "Tema",
+      "year": 1974,
+      "category": "Film/TV",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Otpisani+Tema"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Otpisani+Tema",
+        "local": ""
+      },
+      "notes": "Serija godina"
+    },
+    {
+      "id": "HB158",
+      "deck": "balkan",
+      "artist": "Povratak otpisanih",
+      "title": "Tema",
+      "year": 1976,
+      "category": "Film/TV",
+      "difficulty": "Srednje",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Povratak+otpisanih+Tema"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Povratak+otpisanih+Tema",
+        "local": ""
+      },
+      "notes": "Serija godina"
+    },
+    {
+      "id": "HB159",
+      "deck": "balkan",
+      "artist": "Nacionalna klasa",
+      "title": "Flojd",
+      "year": 1979,
+      "category": "Film/TV",
+      "difficulty": "Srednje",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Nacionalna+klasa+Flojd"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Nacionalna+klasa+Flojd",
+        "local": ""
+      },
+      "notes": "Film godina"
+    },
+    {
+      "id": "HB160",
+      "deck": "balkan",
+      "artist": "Srećni ljudi",
+      "title": "Tema",
+      "year": 1993,
+      "category": "Film/TV",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Sre%C4%87ni+ljudi+Tema"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Sre%C4%87ni+ljudi+Tema",
+        "local": ""
+      },
+      "notes": "Serija godina"
+    },
+    {
+      "id": "HB161",
+      "deck": "balkan",
+      "artist": "Porodično blago",
+      "title": "Tema",
+      "year": 1998,
+      "category": "Film/TV",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Porodi%C4%8Dno+blago+Tema"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Porodi%C4%8Dno+blago+Tema",
+        "local": ""
+      },
+      "notes": "Serija godina"
+    },
+    {
+      "id": "HB162",
+      "deck": "balkan",
+      "artist": "Vratiće se rode",
+      "title": "Tema",
+      "year": 2007,
+      "category": "Film/TV",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Vrati%C4%87e+se+rode+Tema"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Vrati%C4%87e+se+rode+Tema",
+        "local": ""
+      },
+      "notes": "Serija godina"
+    },
+    {
+      "id": "HB163",
+      "deck": "balkan",
+      "artist": "Montevideo",
+      "title": "Pukni zoro",
+      "year": 2010,
+      "category": "Film/TV",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Montevideo+Pukni+zoro"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Montevideo+Pukni+zoro",
+        "local": ""
+      },
+      "notes": "Film godina"
+    },
+    {
+      "id": "HB164",
+      "deck": "balkan",
+      "artist": "Kamiondžije",
+      "title": "Oj, oj, oj, kaluđere",
+      "year": 1972,
+      "category": "Film/TV",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Kamiond%C5%BEije+Oj%2C+oj%2C+oj%2C+kalu%C4%91ere"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Kamiond%C5%BEije+Oj%2C+oj%2C+oj%2C+kalu%C4%91ere",
+        "local": ""
+      },
+      "notes": "Kamiondžije / pesma poznata kao 'Oj kaluđere nauči me'"
+    },
+    {
+      "id": "HB165",
+      "deck": "balkan",
+      "artist": "Tesna koža",
+      "title": "Tema",
+      "year": 1982,
+      "category": "Film/TV",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Tesna+ko%C5%BEa+Tema"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Tesna+ko%C5%BEa+Tema",
+        "local": ""
+      },
+      "notes": "Film godina"
+    },
+    {
+      "id": "HB166",
+      "deck": "balkan",
+      "artist": "Složna braća",
+      "title": "Tema",
+      "year": 1995,
+      "category": "Film/TV",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Slo%C5%BEna+bra%C4%87a+Tema"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Slo%C5%BEna+bra%C4%87a+Tema",
+        "local": ""
+      },
+      "notes": "Serija godina"
+    },
+    {
+      "id": "HB167",
+      "deck": "balkan",
+      "artist": "Otvorena vrata",
+      "title": "Tema",
+      "year": 1994,
+      "category": "Film/TV",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Otvorena+vrata+Tema"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Otvorena+vrata+Tema",
+        "local": ""
+      },
+      "notes": "Serija godina"
+    },
+    {
+      "id": "HB168",
+      "deck": "balkan",
+      "artist": "Zona Zamfirova",
+      "title": "Tema",
+      "year": 2002,
+      "category": "Film/TV",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Zona+Zamfirova+Tema"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Zona+Zamfirova+Tema",
+        "local": ""
+      },
+      "notes": "Film godina"
+    },
+    {
+      "id": "HB169",
+      "deck": "balkan",
+      "artist": "Crni Gruja",
+      "title": "Tema",
+      "year": 2003,
+      "category": "Film/TV",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Crni+Gruja+Tema"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Crni+Gruja+Tema",
+        "local": ""
+      },
+      "notes": "Serija godina"
+    },
+    {
+      "id": "HB170",
+      "deck": "balkan",
+      "artist": "Sivi dom",
+      "title": "Na zadnjem sjedištu moga auta",
+      "year": 1986,
+      "category": "Film/TV",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Sivi+dom+Na+zadnjem+sjedi%C5%A1tu+moga+auta"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Sivi+dom+Na+zadnjem+sjedi%C5%A1tu+moga+auta",
+        "local": ""
+      },
+      "notes": "Serija godina / proveriti izvođača"
+    },
+    {
+      "id": "HB171",
+      "deck": "balkan",
+      "artist": "Žikina dinastija",
+      "title": "Tema",
+      "year": 1985,
+      "category": "Film/TV",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=%C5%BDikina+dinastija+Tema"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=%C5%BDikina+dinastija+Tema",
+        "local": ""
+      },
+      "notes": "Film/serijal godina"
+    },
+    {
+      "id": "HB172",
+      "deck": "balkan",
+      "artist": "Policajac sa Petlovog brda",
+      "title": "Tema",
+      "year": 1992,
+      "category": "Film/TV",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Policajac+sa+Petlovog+brda+Tema"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Policajac+sa+Petlovog+brda+Tema",
+        "local": ""
+      },
+      "notes": "Serija/film godina"
+    },
+    {
+      "id": "HB173",
+      "deck": "balkan",
+      "artist": "Varljivo leto '68",
+      "title": "Tema",
+      "year": 1984,
+      "category": "Film/TV",
+      "difficulty": "Srednje",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Varljivo+leto+%2768+Tema"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Varljivo+leto+%2768+Tema",
+        "local": ""
+      },
+      "notes": "Film godina"
+    },
+    {
+      "id": "HB174",
+      "deck": "balkan",
+      "artist": "Maratonci trče počasni krug",
+      "title": "Tema",
+      "year": 1982,
+      "category": "Film/TV",
+      "difficulty": "Lako",
+      "clip": {
+        "type": "none",
+        "local": "",
+        "spotify_uri": "",
+        "youtube_id": "",
+        "youtube_search": "https://www.youtube.com/results?search_query=Maratonci+tr%C4%8De+po%C4%8Dasni+krug+Tema"
+      },
+      "full": {
+        "spotify_uri": "",
+        "youtube_url": "https://www.youtube.com/results?search_query=Maratonci+tr%C4%8De+po%C4%8Dasni+krug+Tema",
+        "local": ""
+      },
+      "notes": "Film godina"
+    }
+  ]
+}

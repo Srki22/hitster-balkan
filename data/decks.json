@@ -1,0 +1,10 @@
+{
+  "defaultDeck": "balkan",
+  "decks": [
+    {
+      "slug": "balkan",
+      "name": "Hitster Balkan",
+      "file": "data/balkan.json"
+    }
+  ]
+}
