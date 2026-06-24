@@ -27,3 +27,110 @@
 .game-result.wrong{border:1px solid #9b3434;color:#ff9a9a}
 .after-correct{margin-top:14px}
 @media(max-width:760px){.game-layout{grid-template-columns:1fr}.scoreboard{order:2}.game-main{order:1}.count-grid{grid-template-columns:repeat(2,1fr)}}
+
+
+/* Game mode v2 cosmetics */
+.game-brand-mini{
+  display:inline-block;
+  margin-bottom:12px;
+  padding:8px 12px;
+  border:1px solid rgba(245,197,66,.35);
+  border-radius:999px;
+  color:#f5c542;
+  font-weight:900;
+  letter-spacing:.08em;
+  font-size:12px;
+  background:linear-gradient(90deg,rgba(245,197,66,.08),rgba(255,255,255,.03));
+}
+.timeline{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(74px,1fr));
+  gap:10px;
+  align-items:center;
+  justify-content:center;
+  margin:14px auto 16px;
+  max-width:720px;
+}
+.timeline-card{
+  position:relative;
+  min-height:108px;
+  border:1px solid rgba(245,197,66,.24);
+  border-radius:18px;
+  background:
+    radial-gradient(circle at 30% 20%,rgba(245,197,66,.22),transparent 32%),
+    linear-gradient(160deg,#2a2a2a,#171717);
+  box-shadow:0 14px 32px rgba(0,0,0,.28);
+  overflow:hidden;
+}
+.timeline-card:before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(135deg,rgba(255,255,255,.10),transparent 35%);
+  pointer-events:none;
+}
+.timeline-card-year{
+  position:absolute;
+  left:8px;
+  right:8px;
+  top:38px;
+  font-size:26px;
+  line-height:1;
+  font-weight:1000;
+  color:#f5c542;
+  text-shadow:0 2px 10px rgba(0,0,0,.35);
+}
+.timeline-arrow{
+  position:absolute;
+  top:7px;
+  width:30px;
+  height:30px;
+  border:1px solid rgba(255,255,255,.16);
+  border-radius:999px;
+  background:rgba(0,0,0,.42);
+  color:#fff;
+  font-size:18px;
+  font-weight:900;
+  cursor:pointer;
+  z-index:2;
+  transition:transform .12s ease, background .12s ease;
+}
+.timeline-arrow:hover{
+  transform:scale(1.08);
+  background:rgba(245,197,66,.22);
+}
+.timeline-arrow-left{left:7px}
+.timeline-arrow-right{right:7px}
+.song-card-unknown{
+  margin:10px auto 0;
+  max-width:320px;
+  padding:16px;
+  border-radius:20px;
+  border:1px dashed rgba(245,197,66,.35);
+  background:rgba(245,197,66,.06);
+}
+.song-card-icon{
+  width:46px;
+  height:46px;
+  margin:0 auto 8px;
+  display:grid;
+  place-items:center;
+  border-radius:50%;
+  background:#f5c542;
+  color:#111;
+  font-size:26px;
+  font-weight:1000;
+}
+.song-card-title{font-size:20px;font-weight:900}
+.song-card-help{margin-top:6px;color:#bbb;font-size:13px}
+.guess-slots{display:block}
+.guess-slots button{display:none}
+@media(max-width:520px){
+  .timeline{grid-template-columns:repeat(3,1fr);gap:8px}
+  .timeline-card{min-height:96px;border-radius:16px}
+  .timeline-card-year{font-size:22px;top:36px}
+  .timeline-arrow{width:28px;height:28px;font-size:16px}
+}
+@media(max-width:380px){
+  .timeline{grid-template-columns:repeat(2,1fr)}
+}

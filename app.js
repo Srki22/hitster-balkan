@@ -92,7 +92,7 @@ async function init() {
 function bindControls() {
   el("controls").classList.remove("hidden");
   el("startBtn").onclick = () => startPlayback();
-  el("replayBtn").onclick = () => startPlayback();
+  el("replayBtn").onclick = replayCurrentCard;
   el("revealBtn").onclick = reveal;
   if (el("reportBtn")) el("reportBtn").onclick = reportSong;
   el("nextBtn").onclick = nextRandom;
@@ -176,6 +176,19 @@ function playYouTube(videoId, startSeconds=0, endSeconds=0) {
     ytPlayer.setVolume(85);
     ytPlayer.playVideo();
   }
+}
+
+async function replayCurrentCard() {
+  stopPlayback();
+  el("startBtn").classList.add("hidden");
+  if (ytPlayer && ytPlayer.destroy) {
+    try {
+      ytPlayer.destroy();
+    } catch (e) {}
+    ytPlayer = null;
+  }
+  pendingPlay = false;
+  await attemptAutoplay();
 }
 
 function stopPlayback() {
@@ -298,18 +311,49 @@ function renderGamePanel() {
   const player = currentPlayer();
   const sorted = [...player.timeline].sort((a, b) => a - b);
 
-  el("turnInfo").textContent = `${player.name} igra — postavi pesmu na timeline`;
-  el("timeline").innerHTML = sorted.map(y => `<span class="timeline-year">${y}</span>`).join("");
+  el("turnInfo").textContent = `${player.name} igra — ubaci novu pesmu na timeline`;
+
+  const timeline = el("timeline");
+  timeline.innerHTML = "";
+
+  sorted.forEach((year, index) => {
+    const cardEl = document.createElement("div");
+    cardEl.className = "timeline-card";
+
+    const left = document.createElement("button");
+    left.className = "timeline-arrow timeline-arrow-left";
+    left.textContent = "←";
+    left.title = "Pre ove godine";
+    left.onclick = () => submitGuess({
+      min: index === 0 ? -Infinity : sorted[index - 1],
+      max: year
+    });
+
+    const yearEl = document.createElement("div");
+    yearEl.className = "timeline-card-year";
+    yearEl.textContent = year;
+
+    const right = document.createElement("button");
+    right.className = "timeline-arrow timeline-arrow-right";
+    right.textContent = "→";
+    right.title = "Posle ove godine";
+    right.onclick = () => submitGuess({
+      min: year,
+      max: index === sorted.length - 1 ? Infinity : sorted[index + 1]
+    });
+
+    cardEl.appendChild(left);
+    cardEl.appendChild(yearEl);
+    cardEl.appendChild(right);
+    timeline.appendChild(cardEl);
+  });
 
   const box = el("guessSlots");
-  box.innerHTML = "";
-
-  buildSlots(sorted).forEach(slot => {
-    const btn = document.createElement("button");
-    btn.textContent = slot.label;
-    btn.onclick = () => submitGuess(slot);
-    box.appendChild(btn);
-  });
+  box.innerHTML = `<div class="song-card-unknown">
+    <div class="song-card-icon">♪</div>
+    <div class="song-card-title">Nova pesma</div>
+    <div class="song-card-help">Klikni ← ili → na timeline kartici gde misliš da pripada.</div>
+  </div>`;
 }
 
 function buildSlots(years) {
@@ -428,5 +472,11 @@ async function reportSong() {
     showToast("Prijava nije poslata. Probaj ponovo.");
   }
 
-  if (mode === "shuffle") setTimeout(() => nextRandom(), 1500);
+  if (isGameMode) {
+    setTimeout(() => {
+      startTurn();
+    }, 900);
+  } else if (mode === "shuffle") {
+    setTimeout(() => nextRandom(), 1500);
+  }
 }
