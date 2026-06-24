@@ -1,4 +1,3 @@
-
 const GOOGLE_FORM_ACTION =
   "https://docs.google.com/forms/d/e/1FAIpQLSfsMEOVkXP_jZHoxsYcgbIacA2BdYL4B9T3oTzq9rC3QLaxlA/formResponse";
 
@@ -25,6 +24,14 @@ let ytPlayer = null;
 let youtubeReady = false;
 let pendingPlay = false;
 
+const isGameMode = mode === "game";
+let game = {
+  players: [],
+  currentPlayerIndex: 0,
+  currentCard: null,
+  awaitingGuess: false
+};
+
 window.onYouTubeIframeAPIReady = () => {
   youtubeReady = true;
   if (pendingPlay) startPlayback();
@@ -47,8 +54,26 @@ function pickCardById(id) {
   card = deck.cards.find(c => c.id === id);
 }
 
+function pickRandomPlayableCard() {
+  if (used.size >= deck.cards.length) used.clear();
+  const available = deck.cards.filter(c => !used.has(c.id));
+  const selected = available[Math.floor(Math.random() * available.length)];
+  used.add(selected.id);
+  return selected;
+}
+
+function randomAnchorYear() {
+  return 1960 + Math.floor(Math.random() * (2025 - 1960 + 1));
+}
+
 async function init() {
   await loadDeck();
+
+  if (isGameMode) {
+    initGameMode();
+    return;
+  }
+
   if (mode === "shuffle" && !cardId) {
     pickRandomCard();
     el("nextBtn").classList.remove("hidden");
@@ -69,8 +94,10 @@ function bindControls() {
   el("startBtn").onclick = () => startPlayback();
   el("replayBtn").onclick = () => startPlayback();
   el("revealBtn").onclick = reveal;
-  el("reportBtn").onclick = reportSong;
+  if (el("reportBtn")) el("reportBtn").onclick = reportSong;
   el("nextBtn").onclick = nextRandom;
+  if (el("bankBtn")) el("bankBtn").onclick = bankAndNextPlayer;
+  if (el("continueBtn")) el("continueBtn").onclick = continueSamePlayer;
 }
 
 function renderHidden() {
@@ -177,6 +204,196 @@ async function nextRandom() {
   await attemptAutoplay();
 }
 
+
+function initGameMode() {
+  document.querySelector(".app > .card").classList.add("hidden");
+  el("setupScreen").classList.remove("hidden");
+
+  const countBox = el("playerCountButtons");
+  countBox.innerHTML = "";
+  for (let i = 1; i <= 10; i++) {
+    const btn = document.createElement("button");
+    btn.textContent = i;
+    btn.onclick = () => startPlayerNameEntry(i);
+    countBox.appendChild(btn);
+  }
+}
+
+function startPlayerNameEntry(count) {
+  game.players = [];
+  game.targetPlayerCount = count;
+  game.nameEntryIndex = 1;
+  el("playerCountStep").classList.add("hidden");
+  el("playerNameStep").classList.remove("hidden");
+  askPlayerName();
+  el("playerNameConfirm").onclick = confirmPlayerName;
+  el("playerNameInput").onkeydown = e => {
+    if (e.key === "Enter") confirmPlayerName();
+  };
+}
+
+function askPlayerName() {
+  el("playerNameTitle").textContent = `Ime igrača ${game.nameEntryIndex}`;
+  el("playerNameInput").value = "";
+  el("playerNameInput").focus();
+}
+
+function confirmPlayerName() {
+  const name = el("playerNameInput").value.trim() || `Igrač ${game.nameEntryIndex}`;
+  const anchorYear = randomAnchorYear();
+
+  game.players.push({ name, score: 1, timeline: [anchorYear] });
+
+  if (game.nameEntryIndex >= game.targetPlayerCount) {
+    startGame();
+    return;
+  }
+
+  game.nameEntryIndex += 1;
+  askPlayerName();
+}
+
+function startGame() {
+  el("setupScreen").classList.add("hidden");
+  el("gameScreen").classList.remove("hidden");
+  document.querySelector(".app > .card").classList.remove("hidden");
+  bindControls();
+  el("nextBtn").classList.add("hidden");
+  el("gamePanel").classList.remove("hidden");
+  startTurn();
+}
+
+function currentPlayer() {
+  return game.players[game.currentPlayerIndex];
+}
+
+async function startTurn() {
+  const player = currentPlayer();
+  game.currentCard = pickRandomPlayableCard();
+  card = game.currentCard;
+
+  renderPlayers();
+  renderHidden();
+  renderGamePanel();
+  el("afterCorrect").classList.add("hidden");
+  el("gameResult").classList.add("hidden");
+  game.awaitingGuess = true;
+
+  await attemptAutoplay();
+}
+
+function renderPlayers() {
+  const list = el("playersList");
+  list.innerHTML = "";
+
+  game.players.forEach((p, i) => {
+    const row = document.createElement("div");
+    row.className = "player-row" + (i === game.currentPlayerIndex ? " active" : "");
+    row.innerHTML = `<span class="player-name">${escapeHtml(p.name)}</span><span class="player-score">${p.score}/10</span>`;
+    list.appendChild(row);
+  });
+}
+
+function renderGamePanel() {
+  const player = currentPlayer();
+  const sorted = [...player.timeline].sort((a, b) => a - b);
+
+  el("turnInfo").textContent = `${player.name} igra — postavi pesmu na timeline`;
+  el("timeline").innerHTML = sorted.map(y => `<span class="timeline-year">${y}</span>`).join("");
+
+  const box = el("guessSlots");
+  box.innerHTML = "";
+
+  buildSlots(sorted).forEach(slot => {
+    const btn = document.createElement("button");
+    btn.textContent = slot.label;
+    btn.onclick = () => submitGuess(slot);
+    box.appendChild(btn);
+  });
+}
+
+function buildSlots(years) {
+  const slots = [];
+  slots.push({ label: `Pre ili u ${years[0]}`, min: -Infinity, max: years[0] });
+
+  for (let i = 0; i < years.length - 1; i++) {
+    slots.push({ label: `${years[i]} — ${years[i + 1]}`, min: years[i], max: years[i + 1] });
+  }
+
+  slots.push({ label: `${years[years.length - 1]} ili posle`, min: years[years.length - 1], max: Infinity });
+  return slots;
+}
+
+function submitGuess(slot) {
+  if (!game.awaitingGuess) return;
+
+  game.awaitingGuess = false;
+  const player = currentPlayer();
+  const songYear = Number(card.year);
+  const correct = songYear >= slot.min && songYear <= slot.max;
+
+  reveal();
+
+  const result = el("gameResult");
+  result.classList.remove("hidden", "correct", "wrong");
+
+  if (correct) {
+    player.score += 1;
+    player.timeline.push(songYear);
+    player.timeline.sort((a, b) => a - b);
+
+    result.classList.add("correct");
+    result.textContent = `Tačno! ${card.artist} — ${card.title} (${songYear}). ${player.name} sada ima ${player.score} poena.`;
+
+    renderPlayers();
+    renderGamePanel();
+
+    if (player.score >= 10) {
+      endGame(player);
+      return;
+    }
+
+    el("afterCorrect").classList.remove("hidden");
+  } else {
+    result.classList.add("wrong");
+    result.textContent = `Netačno. Pesma je iz ${songYear}. ${player.name} ostaje na ${player.score} poena.`;
+    setTimeout(nextPlayerTurn, 2200);
+  }
+}
+
+function bankAndNextPlayer() {
+  nextPlayerTurn();
+}
+
+function continueSamePlayer() {
+  startTurn();
+}
+
+function nextPlayerTurn() {
+  game.currentPlayerIndex = (game.currentPlayerIndex + 1) % game.players.length;
+  startTurn();
+}
+
+function endGame(player) {
+  stopPlayback();
+  el("guessSlots").innerHTML = "";
+  el("afterCorrect").classList.add("hidden");
+  el("turnInfo").textContent = `Pobednik: ${player.name}`;
+  const result = el("gameResult");
+  result.classList.remove("hidden", "wrong");
+  result.classList.add("correct");
+  result.textContent = `${player.name} je prvi stigao do 10 poena!`;
+}
+
+function escapeHtml(value) {
+  return String(value)
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;")
+    .replaceAll("'", "&#039;");
+}
+
 init().catch(err => {
   console.error(err);
   el("state").textContent = "Greška pri učitavanju baze.";
@@ -185,11 +402,10 @@ init().catch(err => {
 
 function showToast(message) {
   const toast = el("toast");
+  if (!toast) return;
   toast.textContent = message;
   toast.classList.remove("hidden");
-  setTimeout(() => {
-    toast.classList.add("hidden");
-  }, 2500);
+  setTimeout(() => toast.classList.add("hidden"), 2500);
 }
 
 async function reportSong() {
@@ -205,21 +421,12 @@ async function reportSong() {
   form.append(FORM_FIELDS.page_url, window.location.href);
 
   try {
-    await fetch(GOOGLE_FORM_ACTION, {
-      method: "POST",
-      mode: "no-cors",
-      body: form
-    });
-
+    await fetch(GOOGLE_FORM_ACTION, { method: "POST", mode: "no-cors", body: form });
     showToast("Hvala na prijavi. Označeno, rešavamo uskoro.");
   } catch (err) {
     console.error(err);
-    showToast("Prijava sačuvana lokalno.");
+    showToast("Prijava nije poslata. Probaj ponovo.");
   }
 
-  if (mode === "shuffle") {
-    setTimeout(() => {
-      nextRandom();
-    }, 1500);
-  }
+  if (mode === "shuffle") setTimeout(() => nextRandom(), 1500);
 }

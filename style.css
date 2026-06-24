@@ -1,3 +1,29 @@
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#111;color:#fff;min-height:100vh;display:grid;place-items:center}.app{width:min(94vw,560px)}.card{background:linear-gradient(160deg,#111,#222 55%,#101010);border:1px solid #333;border-radius:28px;padding:32px;box-shadow:0 24px 80px rgba(0,0,0,.45);text-align:center;position:relative;overflow:hidden}.brand{font-weight:900;letter-spacing:.08em;font-size:52px;line-height:.9;margin:20px 0 28px}.brand span{font-size:32px;color:#f5c542}.state{color:#bbb;margin:18px 0;min-height:26px}.hidden{display:none}.primary,.secondary{border:0;border-radius:999px;padding:14px 22px;margin:8px;font-size:18px;font-weight:700;cursor:pointer}.primary{background:#f5c542;color:#111}.secondary{background:#333;color:#fff}.answer{margin-top:26px;border-top:1px solid #333;padding-top:24px}.artist{font-size:28px;font-weight:800}.title{font-size:22px;margin-top:8px}.year{font-size:64px;font-weight:900;color:#f5c542;margin:16px 0}.meta{color:#aaa;margin-bottom:14px}.links a{display:inline-block;margin:8px;padding:10px 14px;border-radius:999px;background:#272727;color:#fff;text-decoration:none}.external{margin-top:18px;color:#bbb;font-size:14px;line-height:1.45}.external a{color:#f5c542}#ytHolder{position:absolute;width:1px;height:1px;left:-9999px;top:-9999px;overflow:hidden;opacity:0;pointer-events:none}.controls{margin-top:16px}.playing{color:#f5c542;font-weight:700}
 
 .toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#222;color:#fff;border:1px solid #444;padding:14px 20px;border-radius:12px;z-index:9999;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+
+/* Game mode */
+.setup-card{background:linear-gradient(160deg,#111,#222 55%,#101010);border:1px solid #333;border-radius:28px;padding:32px;box-shadow:0 24px 80px rgba(0,0,0,.45);text-align:center}
+.count-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:20px}
+.count-grid button{border:0;border-radius:16px;padding:16px;font-size:22px;font-weight:900;background:#333;color:#fff;cursor:pointer}
+.name-input{width:100%;border:1px solid #444;border-radius:16px;background:#151515;color:#fff;font-size:24px;padding:14px 16px;margin:12px 0 18px;text-align:center}
+.game-layout{width:min(96vw,980px);display:grid;grid-template-columns:260px 1fr;gap:18px;align-items:start}
+.game-main .card{width:100%}
+.scoreboard{background:#191919;border:1px solid #333;border-radius:22px;padding:16px;box-shadow:0 16px 50px rgba(0,0,0,.35)}
+.score-title{font-weight:900;color:#f5c542;margin-bottom:12px;font-size:20px}
+.player-row{display:flex;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:14px;margin-bottom:8px;background:#242424;color:#ddd}
+.player-row.active{outline:2px solid #f5c542;color:#fff}
+.player-name{font-weight:800;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.player-score{font-weight:900;color:#f5c542}
+.game-panel{margin-top:16px;background:#181818;border:1px solid #333;border-radius:22px;padding:18px;text-align:center}
+.turn-info{font-size:20px;font-weight:800;margin-bottom:14px}
+.timeline{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0 16px}
+.timeline-year{background:#2a2a2a;border:1px solid #444;border-radius:999px;padding:9px 13px;font-weight:900;color:#f5c542}
+.guess-slots{display:grid;gap:10px;margin-top:12px}
+.guess-slots button{border:1px solid #444;border-radius:16px;background:#292929;color:#fff;padding:13px;font-size:17px;font-weight:800;cursor:pointer}
+.guess-slots button:hover{background:#333}
+.game-result{margin-top:14px;padding:14px;border-radius:16px;background:#242424;font-weight:800}
+.game-result.correct{border:1px solid #2f8f46;color:#8dffa6}
+.game-result.wrong{border:1px solid #9b3434;color:#ff9a9a}
+.after-correct{margin-top:14px}
+@media(max-width:760px){.game-layout{grid-template-columns:1fr}.scoreboard{order:2}.game-main{order:1}.count-grid{grid-template-columns:repeat(2,1fr)}}

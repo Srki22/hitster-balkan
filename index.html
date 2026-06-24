@@ -8,6 +8,25 @@
 </head>
 <body>
   <main class="app">
+    <section id="setupScreen" class="setup-card hidden">
+      <div class="brand">HITSTER<br><span>BALKAN</span></div>
+      <div id="playerCountStep">
+        <h2>Koliko igrača igra?</h2>
+        <div id="playerCountButtons" class="count-grid"></div>
+      </div>
+      <div id="playerNameStep" class="hidden">
+        <h2 id="playerNameTitle">Ime igrača</h2>
+        <input id="playerNameInput" class="name-input" type="text" autocomplete="off" />
+        <button id="playerNameConfirm" class="primary">Potvrdi</button>
+      </div>
+    </section>
+
+    <section id="gameScreen" class="game-layout hidden">
+      <aside class="scoreboard">
+        <div class="score-title">Igrači</div>
+        <div id="playersList"></div>
+      </aside>
+      <section class="game-main">
     <section class="card">
       <div class="brand">HITSTER<br><span>BALKAN</span></div>
       <div id="state" class="state">Učitavanje...</div>
@@ -28,9 +47,21 @@
         <div class="meta" id="meta"></div>
         <div class="links" id="links"></div>
       </div>
-          <div id="toast" class="toast hidden">Hvala na prijavi. Označeno, rešavamo uskoro.</div>
+    </section>
+        <section id="gamePanel" class="game-panel hidden">
+          <div id="turnInfo" class="turn-info"></div>
+          <div id="timeline" class="timeline"></div>
+          <div id="guessSlots" class="guess-slots"></div>
+          <div id="gameResult" class="game-result hidden"></div>
+          <div id="afterCorrect" class="after-correct hidden">
+            <button id="bankBtn" class="primary">Propusti red i sačuvaj</button>
+            <button id="continueBtn" class="secondary">Nastavi</button>
+          </div>
+        </section>
+      </section>
     </section>
   </main>
+  <div id="toast" class="toast hidden">Hvala na prijavi. Označeno, rešavamo uskoro.</div>
   <script src="https://www.youtube.com/iframe_api"></script>
   <script src="app.js"></script>
 </body>
