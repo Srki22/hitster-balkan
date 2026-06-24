@@ -206,7 +206,7 @@ async function nextRandom() {
 
 
 function initGameMode() {
-  document.querySelector(".app > .card").classList.add("hidden");
+  document.querySelector(".card").classList.add("hidden");
   el("setupScreen").classList.remove("hidden");
 
   const countBox = el("playerCountButtons");
@@ -256,7 +256,7 @@ function confirmPlayerName() {
 function startGame() {
   el("setupScreen").classList.add("hidden");
   el("gameScreen").classList.remove("hidden");
-  document.querySelector(".app > .card").classList.remove("hidden");
+  document.querySelector(".card").classList.remove("hidden");
   bindControls();
   el("nextBtn").classList.add("hidden");
   el("gamePanel").classList.remove("hidden");
