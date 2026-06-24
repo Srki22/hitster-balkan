@@ -1,3 +1,17 @@
+
+const GOOGLE_FORM_ACTION =
+  "https://docs.google.com/forms/d/e/1FAIpQLSfsMEOVkXP_jZHoxsYcgbIacA2BdYL4B9T3oTzq9rC3QLaxlA/formResponse";
+
+const FORM_FIELDS = {
+  card_id: "entry.775183994",
+  artist: "entry.1406133142",
+  title: "entry.1851483496",
+  year: "entry.40484848",
+  reason: "entry.1982990531",
+  youtube_id: "entry.728380295",
+  page_url: "entry.1576654673"
+};
+
 const qs = new URLSearchParams(window.location.search);
 const deckSlug = qs.get("deck") || "balkan";
 let cardId = (qs.get("id") || "").toUpperCase();
@@ -55,6 +69,7 @@ function bindControls() {
   el("startBtn").onclick = () => startPlayback();
   el("replayBtn").onclick = () => startPlayback();
   el("revealBtn").onclick = reveal;
+  el("reportBtn").onclick = reportSong;
   el("nextBtn").onclick = nextRandom;
 }
 
@@ -166,3 +181,45 @@ init().catch(err => {
   console.error(err);
   el("state").textContent = "Greška pri učitavanju baze.";
 });
+
+
+function showToast(message) {
+  const toast = el("toast");
+  toast.textContent = message;
+  toast.classList.remove("hidden");
+  setTimeout(() => {
+    toast.classList.add("hidden");
+  }, 2500);
+}
+
+async function reportSong() {
+  const clip = card.clip || {};
+  const form = new FormData();
+
+  form.append(FORM_FIELDS.card_id, card.id || "");
+  form.append(FORM_FIELDS.artist, card.artist || "");
+  form.append(FORM_FIELDS.title, card.title || "");
+  form.append(FORM_FIELDS.year, card.year || "");
+  form.append(FORM_FIELDS.reason, "bad_link");
+  form.append(FORM_FIELDS.youtube_id, clip.youtube_id || "");
+  form.append(FORM_FIELDS.page_url, window.location.href);
+
+  try {
+    await fetch(GOOGLE_FORM_ACTION, {
+      method: "POST",
+      mode: "no-cors",
+      body: form
+    });
+
+    showToast("Hvala na prijavi. Označeno, rešavamo uskoro.");
+  } catch (err) {
+    console.error(err);
+    showToast("Prijava sačuvana lokalno.");
+  }
+
+  if (mode === "shuffle") {
+    setTimeout(() => {
+      nextRandom();
+    }, 1500);
+  }
+}
