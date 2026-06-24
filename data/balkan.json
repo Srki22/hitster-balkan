@@ -12,18 +12,20 @@
       "category": "Klasici",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Zdravko+%C4%8Coli%C4%87+Ti+si+mi+u+krvi"
+        "youtube_id": "9nBnRu6o4sM",
+        "youtube_search": "https://www.youtube.com/results?search_query=Zdravko+%C4%8Coli%C4%87+Ti+si+mi+u+krvi",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Zdravko+%C4%8Coli%C4%87+Ti+si+mi+u+krvi",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Zdravko Colic - Ti si mi u krvi - (Audio 1984)"
     },
     {
       "id": "HB002",
@@ -34,18 +36,20 @@
       "category": "Klasici",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Zdravko+%C4%8Coli%C4%87+April+u+Beogradu"
+        "youtube_id": "9BiZQnvcNsM",
+        "youtube_search": "https://www.youtube.com/results?search_query=Zdravko+%C4%8Coli%C4%87+April+u+Beogradu",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Zdravko+%C4%8Coli%C4%87+April+u+Beogradu",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Zdravko Colic - April u Beogradu - (Audio 1975)"
     },
     {
       "id": "HB003",
@@ -56,18 +60,20 @@
       "category": "Klasici",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Zdravko+%C4%8Coli%C4%87+Lo%C5%A1e+vino"
+        "youtube_id": "Uuw6KixXKz8",
+        "youtube_search": "https://www.youtube.com/results?search_query=Zdravko+%C4%8Coli%C4%87+Lo%C5%A1e+vino",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Zdravko+%C4%8Coli%C4%87+Lo%C5%A1e+vino",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Zdravko Colic - Lose vino - (Audio 1975)"
     },
     {
       "id": "HB004",
@@ -78,18 +84,20 @@
       "category": "Klasici",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Zdravko+%C4%8Coli%C4%87+Produ%C5%BEi+dalje"
+        "youtube_id": "abtcYIaUuHw",
+        "youtube_search": "https://www.youtube.com/results?search_query=Zdravko+%C4%8Coli%C4%87+Produ%C5%BEi+dalje",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Zdravko+%C4%8Coli%C4%87+Produ%C5%BEi+dalje",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Zdravko Colic - Produzi dalje - (Audio 1977)"
     },
     {
       "id": "HB005",
@@ -100,18 +108,20 @@
       "category": "Klasici",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Zdravko+%C4%8Coli%C4%87+Gori+vatra"
+        "youtube_id": "59jRtH3iiSg",
+        "youtube_search": "https://www.youtube.com/results?search_query=Zdravko+%C4%8Coli%C4%87+Gori+vatra",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Zdravko+%C4%8Coli%C4%87+Gori+vatra",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Zdravko Colic - Gori vatra - (Audio 1973)"
     },
     {
       "id": "HB006",
@@ -122,18 +132,20 @@
       "category": "Klasici",
       "difficulty": "Srednje",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Zdravko+%C4%8Coli%C4%87+%C4%8Cija+je+ono+zvijezda"
+        "youtube_id": "15_AyZYDCIg",
+        "youtube_search": "https://www.youtube.com/results?search_query=Zdravko+%C4%8Coli%C4%87+%C4%8Cija+je+ono+zvijezda",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Zdravko+%C4%8Coli%C4%87+%C4%8Cija+je+ono+zvijezda",
         "local": ""
       },
-      "notes": "Proveriti godinu"
+      "notes": "Proveriti godinu | YT candidate: Zdravko Colic - Cija je  ono zvijezda - (Official Video)"
     },
     {
       "id": "HB007",
@@ -144,18 +156,20 @@
       "category": "Klasici",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Indexi+Bacila+je+sve+niz+rijeku"
+        "youtube_id": "EicUwUpAyik",
+        "youtube_search": "https://www.youtube.com/results?search_query=Indexi+Bacila+je+sve+niz+rijeku",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Indexi+Bacila+je+sve+niz+rijeku",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Indexi - Bacila je sve niz rijeku - (Audio 1998/1999)"
     },
     {
       "id": "HB008",
@@ -166,18 +180,20 @@
       "category": "Klasici",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Bijelo+Dugme+Selma"
+        "youtube_id": "ZLT33QoJL1Y",
+        "youtube_search": "https://www.youtube.com/results?search_query=Bijelo+Dugme+Selma",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Bijelo+Dugme+Selma",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Bijelo Dugme - Selma - ( Audio )"
     },
     {
       "id": "HB009",
@@ -188,18 +204,20 @@
       "category": "Klasici",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Bijelo+Dugme+Kad+bi+bio+bijelo+dugme"
+        "youtube_id": "vmzGWpJCTrk",
+        "youtube_search": "https://www.youtube.com/results?search_query=Bijelo+Dugme+Kad+bi+bio+bijelo+dugme",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Bijelo+Dugme+Kad+bi+bio+bijelo+dugme",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Bijelo Dugme - Kad bi bio bijelo dugme - (Audio)"
     },
     {
       "id": "HB010",
@@ -210,18 +228,20 @@
       "category": "Klasici",
       "difficulty": "Srednje",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Smak+Daire"
+        "youtube_id": "FGfnj1mndak",
+        "youtube_search": "https://www.youtube.com/results?search_query=Smak+Daire",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Smak+Daire",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: SMAK - Daire - (Audio 1977) [HQ]"
     },
     {
       "id": "HB011",
@@ -232,18 +252,20 @@
       "category": "Klasici",
       "difficulty": "Srednje",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=YU+Grupa+Crni+leptir"
+        "youtube_id": "bB57Cjb3D9k",
+        "youtube_search": "https://www.youtube.com/results?search_query=YU+Grupa+Crni+leptir",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=YU+Grupa+Crni+leptir",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Yu Grupa - Crni Leptir"
     },
     {
       "id": "HB012",
@@ -254,18 +276,20 @@
       "category": "Klasici",
       "difficulty": "Srednje",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Time+Za+koji+%C5%BEivot+treba+da+se+rodim"
+        "youtube_id": "xl-_vdcTC7E",
+        "youtube_search": "https://www.youtube.com/results?search_query=Time+Za+koji+%C5%BEivot+treba+da+se+rodim",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Time+Za+koji+%C5%BEivot+treba+da+se+rodim",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Time - Za koji život treba da se rodim (Official lyric video)"
     },
     {
       "id": "HB013",
@@ -276,18 +300,20 @@
       "category": "Klasici",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Oliver+Dragojevi%C4%87+Galeb+i+ja"
+        "youtube_id": "JObzEWp7Mlo",
+        "youtube_search": "https://www.youtube.com/results?search_query=Oliver+Dragojevi%C4%87+Galeb+i+ja",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Oliver+Dragojevi%C4%87+Galeb+i+ja",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Oliver Dragojević - Galeb i ja (Official lyric video)"
     },
     {
       "id": "HB014",
@@ -298,18 +324,20 @@
       "category": "Klasici",
       "difficulty": "Srednje",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Oliver+Dragojevi%C4%87+Skalinada"
+        "youtube_id": "5Bp5MsAIxyo",
+        "youtube_search": "https://www.youtube.com/results?search_query=Oliver+Dragojevi%C4%87+Skalinada",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Oliver+Dragojevi%C4%87+Skalinada",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Oliver Dragojević - Skalinada (Official lyric video)"
     },
     {
       "id": "HB015",
@@ -320,18 +348,20 @@
       "category": "Klasici",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Oliver+Dragojevi%C4%87+Cesarica"
+        "youtube_id": "Venqu0OY8aY",
+        "youtube_search": "https://www.youtube.com/results?search_query=Oliver+Dragojevi%C4%87+Cesarica",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Oliver+Dragojevi%C4%87+Cesarica",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Oliver Dragojević - Cesarica (Official lyric video)"
     },
     {
       "id": "HB016",
@@ -342,18 +372,20 @@
       "category": "Klasici",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Oliver+Dragojevi%C4%87+Moj+lipi+an%C4%91ele"
+        "youtube_id": "zFySIOXijCQ",
+        "youtube_search": "https://www.youtube.com/results?search_query=Oliver+Dragojevi%C4%87+Moj+lipi+an%C4%91ele",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Oliver+Dragojevi%C4%87+Moj+lipi+an%C4%91ele",
         "local": ""
       },
-      "notes": "Proveriti godinu singla"
+      "notes": "Proveriti godinu singla | YT candidate: Oliver Dragojević - Moj lipi anđele (Official lyric video)"
     },
     {
       "id": "HB017",
@@ -364,18 +396,20 @@
       "category": "Klasici",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Oliver+Dragojevi%C4%87+Trag+u+beskraju"
+        "youtube_id": "-7eDxaX9Q5E",
+        "youtube_search": "https://www.youtube.com/results?search_query=Oliver+Dragojevi%C4%87+Trag+u+beskraju",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Oliver+Dragojevi%C4%87+Trag+u+beskraju",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Oliver Dragojević - Trag u beskraju (Official lyric video)"
     },
     {
       "id": "HB018",
@@ -386,18 +420,20 @@
       "category": "Klasici",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Oliver+Dragojevi%C4%87+Kad+mi+do%C4%91e%C5%A1+ti"
+        "youtube_id": "IaI44J-Hrgg",
+        "youtube_search": "https://www.youtube.com/results?search_query=Oliver+Dragojevi%C4%87+Kad+mi+do%C4%91e%C5%A1+ti",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Oliver+Dragojevi%C4%87+Kad+mi+do%C4%91e%C5%A1+ti",
         "local": ""
       },
-      "notes": "Proveriti godinu singla"
+      "notes": "Proveriti godinu singla | YT candidate: Oliver Dragojević - Kad mi dođeš ti (Official lyric video)"
     },
     {
       "id": "HB019",
@@ -408,18 +444,20 @@
       "category": "Klasici",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Kemal+Monteno+Zemljo+moja"
+        "youtube_id": "Hri0fzNSLLE",
+        "youtube_search": "https://www.youtube.com/results?search_query=Kemal+Monteno+Zemljo+moja",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Kemal+Monteno+Zemljo+moja",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Kemal Monteno - Zemljo moja  (Official Video) HD"
     },
     {
       "id": "HB020",
@@ -430,18 +468,20 @@
       "category": "Klasici",
       "difficulty": "Srednje",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Arsen+Dedi%C4%87+Ku%C4%87a+pored+mora"
+        "youtube_id": "-VJL-5TQX9s",
+        "youtube_search": "https://www.youtube.com/results?search_query=Arsen+Dedi%C4%87+Ku%C4%87a+pored+mora",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Arsen+Dedi%C4%87+Ku%C4%87a+pored+mora",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Arsen Dedić - Kuća pored mora (Official lyric video)"
     },
     {
       "id": "HB021",
@@ -452,18 +492,20 @@
       "category": "Klasici",
       "difficulty": "Srednje",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Leb+i+Sol+Aber+dojde+Donke"
+        "youtube_id": "-b2PngtjQLc",
+        "youtube_search": "https://www.youtube.com/results?search_query=Leb+i+Sol+Aber+dojde+Donke",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Leb+i+Sol+Aber+dojde+Donke",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Leb i sol - Aber dojde donke - (Audio 1978) HD"
     },
     {
       "id": "HB022",
@@ -474,18 +516,20 @@
       "category": "Klasici",
       "difficulty": "Srednje",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Josipa+Lisac+Danas+sam+luda"
+        "youtube_id": "p_DfWKhbTSw",
+        "youtube_search": "https://www.youtube.com/results?search_query=Josipa+Lisac+Danas+sam+luda",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Josipa+Lisac+Danas+sam+luda",
         "local": ""
       },
-      "notes": "Proveriti godinu"
+      "notes": "Proveriti godinu | YT candidate: Josipa Lisac - Danas sam luda (Official lyric video)"
     },
     {
       "id": "HB023",
@@ -496,18 +540,20 @@
       "category": "Klasici",
       "difficulty": "Srednje",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Novi+Fosili+Diridonda"
+        "youtube_id": "8yZbjs6-KjI",
+        "youtube_search": "https://www.youtube.com/results?search_query=Novi+Fosili+Diridonda",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Novi+Fosili+Diridonda",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Diridonda"
     },
     {
       "id": "HB024",
@@ -518,18 +564,20 @@
       "category": "Klasici",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Novi+Fosili+Za+dobra+stara+vremena"
+        "youtube_id": "0sIBntGhCrk",
+        "youtube_search": "https://www.youtube.com/results?search_query=Novi+Fosili+Za+dobra+stara+vremena",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Novi+Fosili+Za+dobra+stara+vremena",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: NOVI FOSILI - ZA DOBRA STARA VREMENA (OFFICIAL VIDEO)"
     },
     {
       "id": "HB025",
@@ -540,18 +588,20 @@
       "category": "Klasici",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Magazin+Put+putujem"
+        "youtube_id": "4SjgsTe4d6o",
+        "youtube_search": "https://www.youtube.com/results?search_query=Magazin+Put+putujem",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Magazin+Put+putujem",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Magazin - Put putujem - (Audio 1986) HD"
     },
     {
       "id": "HB026",
@@ -562,18 +612,20 @@
       "category": "Klasici",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Magazin+Kokolo"
+        "youtube_id": "msy7-cArht0",
+        "youtube_search": "https://www.youtube.com/results?search_query=Magazin+Kokolo",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Magazin+Kokolo",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Magazin - Kokolo - (Audio 1983) HD"
     },
     {
       "id": "HB027",
@@ -584,18 +636,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Azra+Balkan"
+        "youtube_id": "vVOUrPyNfh8",
+        "youtube_search": "https://www.youtube.com/results?search_query=Azra+Balkan",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Azra+Balkan",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: АZRА \"BALКАN\""
     },
     {
       "id": "HB028",
@@ -606,18 +660,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Azra+A+%C5%A1ta+da+radim"
+        "youtube_id": "TN4dmeaQw0Y",
+        "youtube_search": "https://www.youtube.com/results?search_query=Azra+A+%C5%A1ta+da+radim",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Azra+A+%C5%A1ta+da+radim",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Azra   A sta da radim     brecalo"
     },
     {
       "id": "HB029",
@@ -628,18 +684,20 @@
       "category": "80e",
       "difficulty": "Srednje",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Idoli+Malj%C4%8Diki"
+        "youtube_id": "fsfKhW_Ys88",
+        "youtube_search": "https://www.youtube.com/results?search_query=Idoli+Malj%C4%8Diki",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Idoli+Malj%C4%8Diki",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Idoli - Maljčiki (Official video)"
     },
     {
       "id": "HB030",
@@ -650,18 +708,20 @@
       "category": "80e",
       "difficulty": "Srednje",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Idoli+%C4%8Cokolada"
+        "youtube_id": "CXa_0MdH-g4",
+        "youtube_search": "https://www.youtube.com/results?search_query=Idoli+%C4%8Cokolada",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Idoli+%C4%8Cokolada",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Idoli - Cokolada - ( Audio )"
     },
     {
       "id": "HB031",
@@ -672,18 +732,20 @@
       "category": "80e",
       "difficulty": "Srednje",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Haustor+Moja+prva+ljubav"
+        "youtube_id": "DmDGSO2yO8I",
+        "youtube_search": "https://www.youtube.com/results?search_query=Haustor+Moja+prva+ljubav",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Haustor+Moja+prva+ljubav",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Haustor - Moja prva ljubav (Official video)"
     },
     {
       "id": "HB032",
@@ -694,18 +756,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Elektri%C4%8Dni+Orgazam+Igra+rokenrol+cela+Jugoslavija"
+        "youtube_id": "CS_DbTbw-vg",
+        "youtube_search": "https://www.youtube.com/results?search_query=Elektri%C4%8Dni+Orgazam+Igra+rokenrol+cela+Jugoslavija",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Elektri%C4%8Dni+Orgazam+Igra+rokenrol+cela+Jugoslavija",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Igra Rok En Rol Cela Jugoslavija"
     },
     {
       "id": "HB033",
@@ -716,18 +780,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=EKV+Par+godina+za+nas"
+        "youtube_id": "KyoJcZHSUHA",
+        "youtube_search": "https://www.youtube.com/results?search_query=EKV+Par+godina+za+nas",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=EKV+Par+godina+za+nas",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Ekatarina Velika - Par godina za nas (Official Audio)"
     },
     {
       "id": "HB034",
@@ -738,18 +804,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=EKV+Krug"
+        "youtube_id": "kDmOQ5FckL4",
+        "youtube_search": "https://www.youtube.com/results?search_query=EKV+Krug",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=EKV+Krug",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Ekatarina Velika - Krug (Official Audio)"
     },
     {
       "id": "HB035",
@@ -760,18 +828,20 @@
       "category": "80e",
       "difficulty": "Srednje",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Film+Zamisli+%C5%BEivot+u+ritmu+muzike+za+ples"
+        "youtube_id": "KbyO5OPWWvs",
+        "youtube_search": "https://www.youtube.com/results?search_query=Film+Zamisli+%C5%BEivot+u+ritmu+muzike+za+ples",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Film+Zamisli+%C5%BEivot+u+ritmu+muzike+za+ples",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: MASSIMO SAVIĆ & JURA STUBLIĆ - Zamisli život u ritmu muzike za ples"
     },
     {
       "id": "HB036",
@@ -782,18 +852,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Bajaga+Moji+drugovi"
+        "youtube_id": "lQTd3-YvBaY",
+        "youtube_search": "https://www.youtube.com/results?search_query=Bajaga+Moji+drugovi",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Bajaga+Moji+drugovi",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Bajaga i Instruktori - Moji drugovi - (Audio 1994)"
     },
     {
       "id": "HB037",
@@ -804,18 +876,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Bajaga+Sa+druge+strane+jastuka"
+        "youtube_id": "ieqzu1zqnME",
+        "youtube_search": "https://www.youtube.com/results?search_query=Bajaga+Sa+druge+strane+jastuka",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Bajaga+Sa+druge+strane+jastuka",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Bajaga & Instruktori - Sa druge strane jastuka (Official audio)"
     },
     {
       "id": "HB038",
@@ -826,18 +900,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Bajaga+Ti%C5%A1ina"
+        "youtube_id": "A8sFkwwf8Xk",
+        "youtube_search": "https://www.youtube.com/results?search_query=Bajaga+Ti%C5%A1ina",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Bajaga+Ti%C5%A1ina",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Bajaga i Instruktori - Tisina - (Audio 1988)"
     },
     {
       "id": "HB039",
@@ -848,18 +924,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Bajaga+Plavi+safir"
+        "youtube_id": "wpDNIHwk-D0",
+        "youtube_search": "https://www.youtube.com/results?search_query=Bajaga+Plavi+safir",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Bajaga+Plavi+safir",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Bajaga i Instruktori - Plavi safir - (Audio 1988)"
     },
     {
       "id": "HB040",
@@ -870,18 +948,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Bajaga+Verujem+ne+verujem"
+        "youtube_id": "gmW8mdDNIk4",
+        "youtube_search": "https://www.youtube.com/results?search_query=Bajaga+Verujem+ne+verujem",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Bajaga+Verujem+ne+verujem",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Bajaga i Instruktori - Verujem ne verujem - (Audio 1988)"
     },
     {
       "id": "HB041",
@@ -892,18 +972,20 @@
       "category": "Novo",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Bajaga+Darja"
+        "youtube_id": "oiapLMa8YLI",
+        "youtube_search": "https://www.youtube.com/results?search_query=Bajaga+Darja",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Bajaga+Darja",
         "local": ""
       },
-      "notes": "Film/serija Hotel Beograd/Balkan - proveriti naslov"
+      "notes": "Film/serija Hotel Beograd/Balkan - proveriti naslov | YT candidate: Milos Bikovic i Bajaga - Darja (Official video 2020)"
     },
     {
       "id": "HB042",
@@ -914,18 +996,20 @@
       "category": "80e",
       "difficulty": "Srednje",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Bajaga+220+u+voltima"
+        "youtube_id": "E60GKcxnzBw",
+        "youtube_search": "https://www.youtube.com/results?search_query=Bajaga+220+u+voltima",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Bajaga+220+u+voltima",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Bajaga i Instruktori - 220 u voltima - (Audio 1985)"
     },
     {
       "id": "HB043",
@@ -936,18 +1020,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Bajaga+Ruski+voz"
+        "youtube_id": "bmDQcy1BkL8",
+        "youtube_search": "https://www.youtube.com/results?search_query=Bajaga+Ruski+voz",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Bajaga+Ruski+voz",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Bajaga i Instruktori - Ruski voz - (Audio 1988)"
     },
     {
       "id": "HB044",
@@ -958,18 +1044,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Bajaga+Godine+prolaze"
+        "youtube_id": "RTpG8Xn5ObU",
+        "youtube_search": "https://www.youtube.com/results?search_query=Bajaga+Godine+prolaze",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Bajaga+Godine+prolaze",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Bajaga i Instruktori - Godine prolaze - (Audio 1988)"
     },
     {
       "id": "HB045",
@@ -980,18 +1068,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Riblja+%C4%8Corba+Dva+dinara+dru%C5%BEe"
+        "youtube_id": "2sMpNA-RXJw",
+        "youtube_search": "https://www.youtube.com/results?search_query=Riblja+%C4%8Corba+Dva+dinara+dru%C5%BEe",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Riblja+%C4%8Corba+Dva+dinara+dru%C5%BEe",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Riblja Čorba - Dva dinara, druže - Official Video"
     },
     {
       "id": "HB046",
@@ -1002,18 +1092,20 @@
       "category": "80e",
       "difficulty": "Srednje",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Denis+%26+Denis+Program+tvog+kompjutera"
+        "youtube_id": "v85IfPLKtIA",
+        "youtube_search": "https://www.youtube.com/results?search_query=Denis+%26+Denis+Program+tvog+kompjutera",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Denis+%26+Denis+Program+tvog+kompjutera",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Denis & Denis - Program tvog kompjutera (Official lyric video)"
     },
     {
       "id": "HB047",
@@ -1024,18 +1116,20 @@
       "category": "80e",
       "difficulty": "Srednje",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Denis+%26+Denis+Ja+sam+la%C5%BEljiva"
+        "youtube_id": "vVGa8gPFWsI",
+        "youtube_search": "https://www.youtube.com/results?search_query=Denis+%26+Denis+Ja+sam+la%C5%BEljiva",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Denis+%26+Denis+Ja+sam+la%C5%BEljiva",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Denis & Denis - Ja Sam Lažljiva"
     },
     {
       "id": "HB048",
@@ -1046,18 +1140,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Plavi+Orkestar+Suada"
+        "youtube_id": "uASp8rXx0u8",
+        "youtube_search": "https://www.youtube.com/results?search_query=Plavi+Orkestar+Suada",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Plavi+Orkestar+Suada",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Plavi Orkestar - Suada - ( Audio )"
     },
     {
       "id": "HB049",
@@ -1068,18 +1164,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Plavi+Orkestar+Bolje+biti+pijan+nego+star"
+        "youtube_id": "ImC-HkQhZjc",
+        "youtube_search": "https://www.youtube.com/results?search_query=Plavi+Orkestar+Bolje+biti+pijan+nego+star",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Plavi+Orkestar+Bolje+biti+pijan+nego+star",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Plavi Orkestar - Bolje biti pijan nego star (Official Lyric Video)"
     },
     {
       "id": "HB050",
@@ -1090,18 +1188,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Plavi+Orkestar+Kad+mi+ka%C5%BEe%C5%A1+pa%C5%A1a"
+        "youtube_id": "dTqHaccHVsE",
+        "youtube_search": "https://www.youtube.com/results?search_query=Plavi+Orkestar+Kad+mi+ka%C5%BEe%C5%A1+pa%C5%A1a",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Plavi+Orkestar+Kad+mi+ka%C5%BEe%C5%A1+pa%C5%A1a",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Plavi Orkestar - Kad mi kazes Pasa"
     },
     {
       "id": "HB051",
@@ -1112,18 +1212,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Plavi+Orkestar+Kaja"
+        "youtube_id": "RXHmgjnl1zE",
+        "youtube_search": "https://www.youtube.com/results?search_query=Plavi+Orkestar+Kaja",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Plavi+Orkestar+Kaja",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Kaja"
     },
     {
       "id": "HB052",
@@ -1134,18 +1236,20 @@
       "category": "80e/90e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Crvena+Jabuka+Dirlija"
+        "youtube_id": "yicqUkpvHIc",
+        "youtube_search": "https://www.youtube.com/results?search_query=Crvena+Jabuka+Dirlija",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Crvena+Jabuka+Dirlija",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Crvena jabuka - Dirlija (Official lyric video)"
     },
     {
       "id": "HB053",
@@ -1156,18 +1260,20 @@
       "category": "90e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Crvena+Jabuka+Tugo+nesre%C4%87o"
+        "youtube_id": "05HqgWyJ9Cs",
+        "youtube_search": "https://www.youtube.com/results?search_query=Crvena+Jabuka+Tugo+nesre%C4%87o",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Crvena+Jabuka+Tugo+nesre%C4%87o",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: TUGO NESREĆO - CRVENA JABUKA (1987)"
     },
     {
       "id": "HB054",
@@ -1178,18 +1284,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Crvena+Jabuka+Ima+ne%C5%A1to+od+srca+do+srca"
+        "youtube_id": "eydFVbI4a5M",
+        "youtube_search": "https://www.youtube.com/results?search_query=Crvena+Jabuka+Ima+ne%C5%A1to+od+srca+do+srca",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Crvena+Jabuka+Ima+ne%C5%A1to+od+srca+do+srca",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Crvena jabuka - Ima nešto od srca do srca (Official lyric video)"
     },
     {
       "id": "HB055",
@@ -1200,18 +1308,20 @@
       "category": "90e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Crvena+Jabuka+Nekako+s+prolje%C4%87a"
+        "youtube_id": "-vzYdtCDAfY",
+        "youtube_search": "https://www.youtube.com/results?search_query=Crvena+Jabuka+Nekako+s+prolje%C4%87a",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Crvena+Jabuka+Nekako+s+prolje%C4%87a",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: CRVENA JABUKA - NEKAKO S PROLJEĆA"
     },
     {
       "id": "HB056",
@@ -1222,18 +1332,20 @@
       "category": "90e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Crvena+Jabuka+To+mi+radi"
+        "youtube_id": "buK9IqBzB20",
+        "youtube_search": "https://www.youtube.com/results?search_query=Crvena+Jabuka+To+mi+radi",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Crvena+Jabuka+To+mi+radi",
         "local": ""
       },
-      "notes": "Proveriti godinu"
+      "notes": "Proveriti godinu | YT candidate: CRVENA JABUKA - TO MI RADI"
     },
     {
       "id": "HB057",
@@ -1244,18 +1356,20 @@
       "category": "90e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Crvena+Jabuka+Volio+bih+da+si+tu"
+        "youtube_id": "0UsKzgamQn4",
+        "youtube_search": "https://www.youtube.com/results?search_query=Crvena+Jabuka+Volio+bih+da+si+tu",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Crvena+Jabuka+Volio+bih+da+si+tu",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Crvena jabuka - Volio bih da si tu"
     },
     {
       "id": "HB058",
@@ -1266,18 +1380,20 @@
       "category": "90e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Crvena+Jabuka+Zovu+nas+ulice"
+        "youtube_id": "RyiZUX7V6iY",
+        "youtube_search": "https://www.youtube.com/results?search_query=Crvena+Jabuka+Zovu+nas+ulice",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Crvena+Jabuka+Zovu+nas+ulice",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: CRVENA JABUKA- ZOVU NAS ULICE"
     },
     {
       "id": "HB059",
@@ -1288,18 +1404,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Zabranjeno+Pu%C5%A1enje+Zenica+Blues"
+        "youtube_id": "Z6YjGldSD8A",
+        "youtube_search": "https://www.youtube.com/results?search_query=Zabranjeno+Pu%C5%A1enje+Zenica+Blues",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Zabranjeno+Pu%C5%A1enje+Zenica+Blues",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Zabranjeno pušenje - Zenica blues (spot) - 1984"
     },
     {
       "id": "HB060",
@@ -1310,18 +1428,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Zabranjeno+Pu%C5%A1enje+Pi%C5%A1onja+i+%C5%BDuga"
+        "youtube_id": "dEWpDlvkf6w",
+        "youtube_search": "https://www.youtube.com/results?search_query=Zabranjeno+Pu%C5%A1enje+Pi%C5%A1onja+i+%C5%BDuga",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Zabranjeno+Pu%C5%A1enje+Pi%C5%A1onja+i+%C5%BDuga",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Zabranjeno pušenje - Balada o Pišonji i Žugi - Pozdrav iz zemlje Safari"
     },
     {
       "id": "HB061",
@@ -1332,18 +1452,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Zabranjeno+Pu%C5%A1enje+Fikreta"
+        "youtube_id": "O2DoLF7fYyY",
+        "youtube_search": "https://www.youtube.com/results?search_query=Zabranjeno+Pu%C5%A1enje+Fikreta",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Zabranjeno+Pu%C5%A1enje+Fikreta",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Zabranjeno pušenje - Fikreta (Posljednja Oaza - U lošoj formi sam) - Pozdrav iz zemlje Safari"
     },
     {
       "id": "HB062",
@@ -1354,18 +1476,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Galija+Digni+ruku"
+        "youtube_id": "QCmqfByHgvg",
+        "youtube_search": "https://www.youtube.com/results?search_query=Galija+Digni+ruku",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Galija+Digni+ruku",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Digni Ruku"
     },
     {
       "id": "HB063",
@@ -1376,18 +1500,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Galija+Dodirni+me"
+        "youtube_id": "s8Spc9Oh5vY",
+        "youtube_search": "https://www.youtube.com/results?search_query=Galija+Dodirni+me",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Galija+Dodirni+me",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Galija - Dodirni me"
     },
     {
       "id": "HB064",
@@ -1398,18 +1524,20 @@
       "category": "90e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Galija+Da+li+si+spavala"
+        "youtube_id": "D1OLrRcxvXU",
+        "youtube_search": "https://www.youtube.com/results?search_query=Galija+Da+li+si+spavala",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Galija+Da+li+si+spavala",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Da Li Si Spavala"
     },
     {
       "id": "HB065",
@@ -1420,18 +1548,20 @@
       "category": "90e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Galija+Na+tvojim+usnama"
+        "youtube_id": "l9mgYC74wP0",
+        "youtube_search": "https://www.youtube.com/results?search_query=Galija+Na+tvojim+usnama",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Galija+Na+tvojim+usnama",
         "local": ""
       },
-      "notes": "Proveriti godinu"
+      "notes": "Proveriti godinu | YT candidate: Galija - Na tvojim usnama - (Audio 1989) HD"
     },
     {
       "id": "HB066",
@@ -1442,18 +1572,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Galija+Jo%C5%A1+uvek+sanjam"
+        "youtube_id": "akOp5AlN4zg",
+        "youtube_search": "https://www.youtube.com/results?search_query=Galija+Jo%C5%A1+uvek+sanjam",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Galija+Jo%C5%A1+uvek+sanjam",
         "local": ""
       },
-      "notes": "Proveriti godinu"
+      "notes": "Proveriti godinu | YT candidate: Galija - Još uvek sanjam"
     },
     {
       "id": "HB067",
@@ -1464,18 +1596,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Kerber+Seobe"
+        "youtube_id": "dBViHSZK2DQ",
+        "youtube_search": "https://www.youtube.com/results?search_query=Kerber+Seobe",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Kerber+Seobe",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Kerber - Seobe  ( OFFICIAL VIDEO )  Unplugged"
     },
     {
       "id": "HB068",
@@ -1486,18 +1620,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Kerber+Ratne+igre"
+        "youtube_id": "3i8eSo4v0JY",
+        "youtube_search": "https://www.youtube.com/results?search_query=Kerber+Ratne+igre",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Kerber+Ratne+igre",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Kerber - War Games (English Subs) / Кербер - Ратне Игре / Kerber - Ratne Igre"
     },
     {
       "id": "HB069",
@@ -1508,18 +1644,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Parni+Valjak+Uhvati+ritam"
+        "youtube_id": "xslVy-8jOVk",
+        "youtube_search": "https://www.youtube.com/results?search_query=Parni+Valjak+Uhvati+ritam",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Parni+Valjak+Uhvati+ritam",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Parni Valjak - Uhvati Ritam"
     },
     {
       "id": "HB070",
@@ -1530,18 +1668,20 @@
       "category": "90e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Parni+Valjak+Sve+jo%C5%A1+miri%C5%A1e+na+nju"
+        "youtube_id": "coEMbzlkzV4",
+        "youtube_search": "https://www.youtube.com/results?search_query=Parni+Valjak+Sve+jo%C5%A1+miri%C5%A1e+na+nju",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Parni+Valjak+Sve+jo%C5%A1+miri%C5%A1e+na+nju",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Parni valjak - Sve jos miriše na nju"
     },
     {
       "id": "HB071",
@@ -1552,18 +1692,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=%C4%90or%C4%91e+Bala%C5%A1evi%C4%87+Pri%C4%8Da+o+Vasi+Lada%C4%8Dkom"
+        "youtube_id": "b-23TCwJcyk",
+        "youtube_search": "https://www.youtube.com/results?search_query=%C4%90or%C4%91e+Bala%C5%A1evi%C4%87+Pri%C4%8Da+o+Vasi+Lada%C4%8Dkom",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=%C4%90or%C4%91e+Bala%C5%A1evi%C4%87+Pri%C4%8Da+o+Vasi+Lada%C4%8Dkom",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: ĐORĐE BALAŠEVIĆ - Prica o Vasi Ladackom - (Audio 2004) HD"
     },
     {
       "id": "HB072",
@@ -1574,18 +1716,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=%C4%90or%C4%91e+Bala%C5%A1evi%C4%87+Ne+lomite+mi+bagrenje"
+        "youtube_id": "wur5LIXbB6s",
+        "youtube_search": "https://www.youtube.com/results?search_query=%C4%90or%C4%91e+Bala%C5%A1evi%C4%87+Ne+lomite+mi+bagrenje",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=%C4%90or%C4%91e+Bala%C5%A1evi%C4%87+Ne+lomite+mi+bagrenje",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: ĐORĐE BALAŠEVIĆ - Ne lomite mi bagrenje - (Live)"
     },
     {
       "id": "HB073",
@@ -1596,18 +1740,20 @@
       "category": "90e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=%C4%90or%C4%91e+Bala%C5%A1evi%C4%87+D-moll"
+        "youtube_id": "aGT1szb0ZbU",
+        "youtube_search": "https://www.youtube.com/results?search_query=%C4%90or%C4%91e+Bala%C5%A1evi%C4%87+D-moll",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=%C4%90or%C4%91e+Bala%C5%A1evi%C4%87+D-moll",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: ĐORĐE BALAŠEVIĆ - D-moll - (Live)"
     },
     {
       "id": "HB074",
@@ -1618,18 +1764,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=%C4%90or%C4%91e+Bala%C5%A1evi%C4%87+Neki+novi+klinci"
+        "youtube_id": "12feJPmExuE",
+        "youtube_search": "https://www.youtube.com/results?search_query=%C4%90or%C4%91e+Bala%C5%A1evi%C4%87+Neki+novi+klinci",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=%C4%90or%C4%91e+Bala%C5%A1evi%C4%87+Neki+novi+klinci",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: ĐORĐE BALAŠEVIĆ - Neki novi klinci - (Audio 2002) HD"
     },
     {
       "id": "HB075",
@@ -1640,18 +1788,20 @@
       "category": "70e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=%C4%90or%C4%91e+Bala%C5%A1evi%C4%87+Ra%C4%8Dunajte+na+nas"
+        "youtube_id": "AyZLdk_aYuk",
+        "youtube_search": "https://www.youtube.com/results?search_query=%C4%90or%C4%91e+Bala%C5%A1evi%C4%87+Ra%C4%8Dunajte+na+nas",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=%C4%90or%C4%91e+Bala%C5%A1evi%C4%87+Ra%C4%8Dunajte+na+nas",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: ĐORĐE BALAŠEVIĆ - Racunajte na nas - (Audio 2000) HD"
     },
     {
       "id": "HB076",
@@ -1662,18 +1812,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=%C4%90or%C4%91e+Bala%C5%A1evi%C4%87+Bo%C5%BEa+zvani+Pub"
+        "youtube_id": "4Rr27ryV_wg",
+        "youtube_search": "https://www.youtube.com/results?search_query=%C4%90or%C4%91e+Bala%C5%A1evi%C4%87+Bo%C5%BEa+zvani+Pub",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=%C4%90or%C4%91e+Bala%C5%A1evi%C4%87+Bo%C5%BEa+zvani+Pub",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: ĐORĐE BALAŠEVIĆ - Boza zvani Pub - (Live)"
     },
     {
       "id": "HB077",
@@ -1684,18 +1836,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=%C4%90or%C4%91e+Bala%C5%A1evi%C4%87+Odlazi+cirkus"
+        "youtube_id": "euNtaHiXAf4",
+        "youtube_search": "https://www.youtube.com/results?search_query=%C4%90or%C4%91e+Bala%C5%A1evi%C4%87+Odlazi+cirkus",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=%C4%90or%C4%91e+Bala%C5%A1evi%C4%87+Odlazi+cirkus",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: ĐORĐE BALAŠEVIĆ - Odlazi cirkus - (Audio 2000) HD"
     },
     {
       "id": "HB078",
@@ -1706,18 +1860,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=%C4%90or%C4%91e+Bala%C5%A1evi%C4%87+Jesen+sti%C5%BEe+dunjo+moja"
+        "youtube_id": "z62StmSvXgo",
+        "youtube_search": "https://www.youtube.com/results?search_query=%C4%90or%C4%91e+Bala%C5%A1evi%C4%87+Jesen+sti%C5%BEe+dunjo+moja",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=%C4%90or%C4%91e+Bala%C5%A1evi%C4%87+Jesen+sti%C5%BEe+dunjo+moja",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: ĐORĐE BALAŠEVIĆ - Svirajte mi, jesen stize dunjo moja - (Live)"
     },
     {
       "id": "HB079",
@@ -1728,18 +1884,20 @@
       "category": "90e",
       "difficulty": "Srednje",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=%C4%90or%C4%91e+Bala%C5%A1evi%C4%87+%C5%BDiveti+slobodno"
+        "youtube_id": "CNXvLbocnkI",
+        "youtube_search": "https://www.youtube.com/results?search_query=%C4%90or%C4%91e+Bala%C5%A1evi%C4%87+%C5%BDiveti+slobodno",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=%C4%90or%C4%91e+Bala%C5%A1evi%C4%87+%C5%BDiveti+slobodno",
         "local": ""
       },
-      "notes": "Proveriti godinu"
+      "notes": "Proveriti godinu | YT candidate: ĐORĐE BALAŠEVIĆ - Ziveti slobodno...  - (Audio 2000) HD"
     },
     {
       "id": "HB080",
@@ -1750,18 +1908,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Prljavo+Kazali%C5%A1te+Marina"
+        "youtube_id": "VkGAAmfbdcs",
+        "youtube_search": "https://www.youtube.com/results?search_query=Prljavo+Kazali%C5%A1te+Marina",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Prljavo+Kazali%C5%A1te+Marina",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Marina"
     },
     {
       "id": "HB081",
@@ -1772,18 +1932,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Prljavo+Kazali%C5%A1te+Heroj+ulice"
+        "youtube_id": "jtnDx59-l9E",
+        "youtube_search": "https://www.youtube.com/results?search_query=Prljavo+Kazali%C5%A1te+Heroj+ulice",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Prljavo+Kazali%C5%A1te+Heroj+ulice",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Prljavo kazalište - Heroj ulice (Live at Arena Zagreb, 2019.) (Official Video)"
     },
     {
       "id": "HB082",
@@ -1794,18 +1956,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Prljavo+Kazali%C5%A1te+Mojoj+majci"
+        "youtube_id": "ubT0vfXSOzM",
+        "youtube_search": "https://www.youtube.com/results?search_query=Prljavo+Kazali%C5%A1te+Mojoj+majci",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Prljavo+Kazali%C5%A1te+Mojoj+majci",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Prljavo Kazaliste - Mojoj Majci (Ruza Hrvatska) Lyrics"
     },
     {
       "id": "HB083",
@@ -1816,18 +1980,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Prljavo+Kazali%C5%A1te+Ru%C5%BEa+hrvatska"
+        "youtube_id": "ubT0vfXSOzM",
+        "youtube_search": "https://www.youtube.com/results?search_query=Prljavo+Kazali%C5%A1te+Ru%C5%BEa+hrvatska",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Prljavo+Kazali%C5%A1te+Ru%C5%BEa+hrvatska",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Prljavo Kazaliste - Mojoj Majci (Ruza Hrvatska) Lyrics"
     },
     {
       "id": "HB084",
@@ -1838,18 +2004,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Prljavo+Kazali%C5%A1te+Sve+je+lako+kad+si+mlad"
+        "youtube_id": "YOif0uGijkQ",
+        "youtube_search": "https://www.youtube.com/results?search_query=Prljavo+Kazali%C5%A1te+Sve+je+lako+kad+si+mlad",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Prljavo+Kazali%C5%A1te+Sve+je+lako+kad+si+mlad",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Sve je lako kad si mlad"
     },
     {
       "id": "HB085",
@@ -1860,18 +2028,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Divlje+Jagode+Motori"
+        "youtube_id": "P4g3hAfryUI",
+        "youtube_search": "https://www.youtube.com/results?search_query=Divlje+Jagode+Motori",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Divlje+Jagode+Motori",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Divlje Jagode - Motori"
     },
     {
       "id": "HB086",
@@ -1882,18 +2052,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Divlje+Jagode+Jedina+moja"
+        "youtube_id": "U3bXqAhVCVA",
+        "youtube_search": "https://www.youtube.com/results?search_query=Divlje+Jagode+Jedina+moja",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Divlje+Jagode+Jedina+moja",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Divlje Jagode - Jedina moja (Live in Beograd 2022)"
     },
     {
       "id": "HB087",
@@ -1904,18 +2076,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Alisa+Sanja"
+        "youtube_id": "KgJnqXP3VS0",
+        "youtube_search": "https://www.youtube.com/results?search_query=Alisa+Sanja",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Alisa+Sanja",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Alisa - Sanja - (Audio 1985)"
     },
     {
       "id": "HB088",
@@ -1926,18 +2100,20 @@
       "category": "80e",
       "difficulty": "Srednje",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Aerodrom+Fratello"
+        "youtube_id": "UAliD0q-kXk",
+        "youtube_search": "https://www.youtube.com/results?search_query=Aerodrom+Fratello",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Aerodrom+Fratello",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Aerodrom - Fratello (Official lyric video)"
     },
     {
       "id": "HB089",
@@ -1948,18 +2124,20 @@
       "category": "90e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Van+Gogh+Neko+te+ima+no%C4%87as"
+        "youtube_id": "KH_OAvpfK4U",
+        "youtube_search": "https://www.youtube.com/results?search_query=Van+Gogh+Neko+te+ima+no%C4%87as",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Van+Gogh+Neko+te+ima+no%C4%87as",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Van Gogh - Neko te ima - (Audio 1991) HD"
     },
     {
       "id": "HB090",
@@ -1970,18 +2148,20 @@
       "category": "90e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Van+Gogh+Klatno"
+        "youtube_id": "2uSW177wHk0",
+        "youtube_search": "https://www.youtube.com/results?search_query=Van+Gogh+Klatno",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Van+Gogh+Klatno",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Van Gogh - Klatno - (Audio 1996) HD"
     },
     {
       "id": "HB091",
@@ -1992,18 +2172,20 @@
       "category": "90e",
       "difficulty": "Srednje",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Van+Gogh+Tragovi+pro%C5%A1losti"
+        "youtube_id": "nZcpa07UVk8",
+        "youtube_search": "https://www.youtube.com/results?search_query=Van+Gogh+Tragovi+pro%C5%A1losti",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Van+Gogh+Tragovi+pro%C5%A1losti",
         "local": ""
       },
-      "notes": "Proveriti godinu"
+      "notes": "Proveriti godinu | YT candidate: Van Gogh - Tragovi prošlosti - (Official Video 1986)"
     },
     {
       "id": "HB092",
@@ -2014,18 +2196,20 @@
       "category": "90e",
       "difficulty": "Srednje",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Van+Gogh+An%C4%91ele+moj+brate"
+        "youtube_id": "UlDfSPVOS1I",
+        "youtube_search": "https://www.youtube.com/results?search_query=Van+Gogh+An%C4%91ele+moj+brate",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Van+Gogh+An%C4%91ele+moj+brate",
         "local": ""
       },
-      "notes": "Proveriti godinu"
+      "notes": "Proveriti godinu | YT candidate: Van Gogh -  Andjele moj brate - (Audio 2013)"
     },
     {
       "id": "HB093",
@@ -2036,18 +2220,20 @@
       "category": "90e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Duck+Da%C4%8Do+volim+te"
+        "youtube_id": "cPZ4VqklksM",
+        "youtube_search": "https://www.youtube.com/results?search_query=Duck+Da%C4%8Do+volim+te",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Duck+Da%C4%8Do+volim+te",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Dačo, Volim Te"
     },
     {
       "id": "HB094",
@@ -2058,18 +2244,20 @@
       "category": "90e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Tap+011+Pekara"
+        "youtube_id": "mhAQUsdFmsk",
+        "youtube_search": "https://www.youtube.com/results?search_query=Tap+011+Pekara",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Tap+011+Pekara",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Tap 011 - Pekara - (Audio 1995) HD"
     },
     {
       "id": "HB095",
@@ -2080,18 +2268,20 @@
       "category": "90e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
         "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Tap+011+Kapetan+Laza+Mati%C4%87"
+        "youtube_search": "https://www.youtube.com/results?search_query=Tap+011+Kapetan+Laza+Mati%C4%87",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Tap+011+Kapetan+Laza+Mati%C4%87",
         "local": ""
       },
-      "notes": "Proveriti godinu"
+      "notes": "Proveriti godinu | YT candidate:"
     },
     {
       "id": "HB096",
@@ -2102,18 +2292,20 @@
       "category": "90e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=ET+Tek+je+12+sati"
+        "youtube_id": "JR6jmsvE7tI",
+        "youtube_search": "https://www.youtube.com/results?search_query=ET+Tek+je+12+sati",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=ET+Tek+je+12+sati",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: ET - TEK JE 12 SATI (official video)"
     },
     {
       "id": "HB097",
@@ -2124,18 +2316,20 @@
       "category": "90e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=ET+Da+ti+nisam+bila+dovoljna"
+        "youtube_id": "C9X7b0OvpaM",
+        "youtube_search": "https://www.youtube.com/results?search_query=ET+Da+ti+nisam+bila+dovoljna",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=ET+Da+ti+nisam+bila+dovoljna",
         "local": ""
       },
-      "notes": "Proveriti godinu"
+      "notes": "Proveriti godinu | YT candidate: Da ti nisam bila dovoljna"
     },
     {
       "id": "HB098",
@@ -2146,18 +2340,20 @@
       "category": "90e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=K2+Malo+soula"
+        "youtube_id": "T1VkNiwA56c",
+        "youtube_search": "https://www.youtube.com/results?search_query=K2+Malo+soula",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=K2+Malo+soula",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: K2 - Malo Soula - (Audio 1996)"
     },
     {
       "id": "HB099",
@@ -2168,18 +2364,20 @@
       "category": "90e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Colonia+Sve+oko+mene+je+grijeh"
+        "youtube_id": "X8-9Yh8uEEY",
+        "youtube_search": "https://www.youtube.com/results?search_query=Colonia+Sve+oko+mene+je+grijeh",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Colonia+Sve+oko+mene+je+grijeh",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Colonia - Sve oko mene je grijeh (Official Video)"
     },
     {
       "id": "HB100",
@@ -2190,18 +2388,20 @@
       "category": "90e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Colonia+Oduzima%C5%A1+mi+dah"
+        "youtube_id": "f2ZmBkFtSn0",
+        "youtube_search": "https://www.youtube.com/results?search_query=Colonia+Oduzima%C5%A1+mi+dah",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Colonia+Oduzima%C5%A1+mi+dah",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Colonia - Oduzimaš mi dah (Official Video)"
     },
     {
       "id": "HB101",
@@ -2212,18 +2412,20 @@
       "category": "90e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Colonia+Plamen+od+ljubavi"
+        "youtube_id": "I7YuF2r9kZ4",
+        "youtube_search": "https://www.youtube.com/results?search_query=Colonia+Plamen+od+ljubavi",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Colonia+Plamen+od+ljubavi",
         "local": ""
       },
-      "notes": "Proveriti godinu"
+      "notes": "Proveriti godinu | YT candidate: Colonia - Plamen od ljubavi (Official video)"
     },
     {
       "id": "HB102",
@@ -2234,18 +2436,20 @@
       "category": "90e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Dino+Merlin+Godinama"
+        "youtube_id": "Td9tYLNjSRc",
+        "youtube_search": "https://www.youtube.com/results?search_query=Dino+Merlin+Godinama",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Dino+Merlin+Godinama",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Dino Merlin feat. Ivana Banfić - Godinama (Official Video)"
     },
     {
       "id": "HB103",
@@ -2256,18 +2460,20 @@
       "category": "2000e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Dino+Merlin+Kad+si+rekla+da+me+voli%C5%A1"
+        "youtube_id": "bw10euhE--8",
+        "youtube_search": "https://www.youtube.com/results?search_query=Dino+Merlin+Kad+si+rekla+da+me+voli%C5%A1",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Dino+Merlin+Kad+si+rekla+da+me+voli%C5%A1",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Dino Merlin - Kad si rekla da me voliš (Official Audio) [2000]"
     },
     {
       "id": "HB104",
@@ -2278,18 +2484,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Dino+Merlin+Kad+zamiri%C5%A1u+jorgovani"
+        "youtube_id": "XfLYJoCkGXA",
+        "youtube_search": "https://www.youtube.com/results?search_query=Dino+Merlin+Kad+zamiri%C5%A1u+jorgovani",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Dino+Merlin+Kad+zamiri%C5%A1u+jorgovani",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Merlin - Kad zamirišu jorgovani (Official audio) [1989]"
     },
     {
       "id": "HB105",
@@ -2300,18 +2508,20 @@
       "category": "2000e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Dino+Merlin+Smijehom+strah+pokrijem"
+        "youtube_id": "_ntu4Q7sffg",
+        "youtube_search": "https://www.youtube.com/results?search_query=Dino+Merlin+Smijehom+strah+pokrijem",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Dino+Merlin+Smijehom+strah+pokrijem",
         "local": ""
       },
-      "notes": "Proveriti godinu"
+      "notes": "Proveriti godinu | YT candidate: Dino Merlin - Smijehom strah pokrijem (Official Video)"
     },
     {
       "id": "HB106",
@@ -2322,18 +2532,20 @@
       "category": "2000e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Dino+Merlin+Deset+mla%C4%91a"
+        "youtube_id": "26LN92sp0ak",
+        "youtube_search": "https://www.youtube.com/results?search_query=Dino+Merlin+Deset+mla%C4%91a",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Dino+Merlin+Deset+mla%C4%91a",
         "local": ""
       },
-      "notes": "Proveriti godinu"
+      "notes": "Proveriti godinu | YT candidate: Dino Merlin - Deset mlađa (Official Video)"
     },
     {
       "id": "HB107",
@@ -2344,18 +2556,20 @@
       "category": "2000e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Dino+Merlin+Sve+je+la%C5%BE"
+        "youtube_id": "jV2t4QyW5wg",
+        "youtube_search": "https://www.youtube.com/results?search_query=Dino+Merlin+Sve+je+la%C5%BE",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Dino+Merlin+Sve+je+la%C5%BE",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Dino Merlin - Sve je laž (Official Audio) [2000]"
     },
     {
       "id": "HB108",
@@ -2366,18 +2580,20 @@
       "category": "90e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Hari+Mata+Hari+Ja+nemam+snage+da+te+ne+volim"
+        "youtube_id": "LuQoktUq1rQ",
+        "youtube_search": "https://www.youtube.com/results?search_query=Hari+Mata+Hari+Ja+nemam+snage+da+te+ne+volim",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Hari+Mata+Hari+Ja+nemam+snage+da+te+ne+volim",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Hari Mata Hari - Ja nemam snage da te ne volim  (Audio 1998)"
     },
     {
       "id": "HB109",
@@ -2388,18 +2604,20 @@
       "category": "2000e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Hari+Mata+Hari+Lejla"
+        "youtube_id": "oyB09CWhzb4",
+        "youtube_search": "https://www.youtube.com/results?search_query=Hari+Mata+Hari+Lejla",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Hari+Mata+Hari+Lejla",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Hari Mata Hari - Lejla - (Audio 2006)"
     },
     {
       "id": "HB110",
@@ -2410,18 +2628,20 @@
       "category": "90e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Hari+Mata+Hari+Strah+me+da+te+volim"
+        "youtube_id": "1Rc-zCYO-tM",
+        "youtube_search": "https://www.youtube.com/results?search_query=Hari+Mata+Hari+Strah+me+da+te+volim",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Hari+Mata+Hari+Strah+me+da+te+volim",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Hari Mata Hari - Strah me da te volim (Audio 2009)"
     },
     {
       "id": "HB111",
@@ -2432,18 +2652,20 @@
       "category": "90e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Hari+Mata+Hari+Kao+domine"
+        "youtube_id": "g0TF8G-1oUw",
+        "youtube_search": "https://www.youtube.com/results?search_query=Hari+Mata+Hari+Kao+domine",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Hari+Mata+Hari+Kao+domine",
         "local": ""
       },
-      "notes": "Proveriti godinu"
+      "notes": "Proveriti godinu | YT candidate: Hari Mata Hari - Kao domine  (Audio 2009)"
     },
     {
       "id": "HB112",
@@ -2454,18 +2676,20 @@
       "category": "90e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Kuguars+Zidareva+ljubav"
+        "youtube_id": "HhJf2LGhwVk",
+        "youtube_search": "https://www.youtube.com/results?search_query=Kuguars+Zidareva+ljubav",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Kuguars+Zidareva+ljubav",
         "local": ""
       },
-      "notes": "Proveriti godinu"
+      "notes": "Proveriti godinu | YT candidate: THE KUGUARS - Зидарева љубав"
     },
     {
       "id": "HB113",
@@ -2476,18 +2700,20 @@
       "category": "90e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Kuguars+Dejo+majstore"
+        "youtube_id": "-IPajKhsMBg",
+        "youtube_search": "https://www.youtube.com/results?search_query=Kuguars+Dejo+majstore",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Kuguars+Dejo+majstore",
         "local": ""
       },
-      "notes": "Proveriti godinu"
+      "notes": "Proveriti godinu | YT candidate: The Kuguars - Dejo majstore / HD"
     },
     {
       "id": "HB114",
@@ -2498,18 +2724,20 @@
       "category": "90e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Kuguars+Jagnje%C4%87a+balada"
+        "youtube_id": "0gRiJ-9lYDY",
+        "youtube_search": "https://www.youtube.com/results?search_query=Kuguars+Jagnje%C4%87a+balada",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Kuguars+Jagnje%C4%87a+balada",
         "local": ""
       },
-      "notes": "Proveriti godinu"
+      "notes": "Proveriti godinu | YT candidate: THE KUGUARS jagnjeca balada"
     },
     {
       "id": "HB115",
@@ -2520,18 +2748,20 @@
       "category": "90e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Kuguars+Bluz+plavih+bluza"
+        "youtube_id": "Ve-rOmARpAc",
+        "youtube_search": "https://www.youtube.com/results?search_query=Kuguars+Bluz+plavih+bluza",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Kuguars+Bluz+plavih+bluza",
         "local": ""
       },
-      "notes": "Proveriti godinu"
+      "notes": "Proveriti godinu | YT candidate: The Kuguars - Bluz plavih bluza"
     },
     {
       "id": "HB116",
@@ -2542,18 +2772,20 @@
       "category": "90e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Neverne+Bebe+Tu%C5%BEna+pesma"
+        "youtube_id": "zatr-7mow0M",
+        "youtube_search": "https://www.youtube.com/results?search_query=Neverne+Bebe+Tu%C5%BEna+pesma",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Neverne+Bebe+Tu%C5%BEna+pesma",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Neverne Bebe - Tuzna Pesma (spot + tekst)"
     },
     {
       "id": "HB117",
@@ -2564,18 +2796,20 @@
       "category": "90e",
       "difficulty": "Srednje",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Darkwood+Dub+%C5%BDivot+po%C4%8Dinje+u+30-oj"
+        "youtube_id": "D86deAzFWhQ",
+        "youtube_search": "https://www.youtube.com/results?search_query=Darkwood+Dub+%C5%BDivot+po%C4%8Dinje+u+30-oj",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Darkwood+Dub+%C5%BDivot+po%C4%8Dinje+u+30-oj",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Darkwood Dub - Život počinje u 30oj"
     },
     {
       "id": "HB118",
@@ -2586,18 +2820,20 @@
       "category": "2000e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=To%C5%A1e+Proeski+%C4%8Cija+si"
+        "youtube_id": "s4mmaHYZaU8",
+        "youtube_search": "https://www.youtube.com/results?search_query=To%C5%A1e+Proeski+%C4%8Cija+si",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=To%C5%A1e+Proeski+%C4%8Cija+si",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Cija Si"
     },
     {
       "id": "HB119",
@@ -2608,18 +2844,20 @@
       "category": "2000e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=To%C5%A1e+Proeski+Pratim+te"
+        "youtube_id": "AFYWPExQrfw",
+        "youtube_search": "https://www.youtube.com/results?search_query=To%C5%A1e+Proeski+Pratim+te",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=To%C5%A1e+Proeski+Pratim+te",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Pratim Te"
     },
     {
       "id": "HB120",
@@ -2630,18 +2868,20 @@
       "category": "2000e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=To%C5%A1e+Proeski+Igra+bez+granica"
+        "youtube_id": "VMT50KhLlRw",
+        "youtube_search": "https://www.youtube.com/results?search_query=To%C5%A1e+Proeski+Igra+bez+granica",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=To%C5%A1e+Proeski+Igra+bez+granica",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Toše Proeski - Igra bez granica (OFFICIAL VIDEO)"
     },
     {
       "id": "HB121",
@@ -2652,18 +2892,20 @@
       "category": "2000e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=To%C5%A1e+Proeski+Jo%C5%A1+i+danas+zamiri%C5%A1e+tre%C5%A1nja"
+        "youtube_id": "C3m4uCkltUQ",
+        "youtube_search": "https://www.youtube.com/results?search_query=To%C5%A1e+Proeski+Jo%C5%A1+i+danas+zamiri%C5%A1e+tre%C5%A1nja",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=To%C5%A1e+Proeski+Jo%C5%A1+i+danas+zamiri%C5%A1e+tre%C5%A1nja",
         "local": ""
       },
-      "notes": "Proveriti godinu"
+      "notes": "Proveriti godinu | YT candidate: Toše Proeski - Još i danas zamiriše trešnja (OFFICIAL VIDEO)"
     },
     {
       "id": "HB122",
@@ -2674,18 +2916,20 @@
       "category": "2000e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=To%C5%A1e+Proeski+Ve%C5%BEi+me+za+sebe"
+        "youtube_id": "qlSNh8gAreU",
+        "youtube_search": "https://www.youtube.com/results?search_query=To%C5%A1e+Proeski+Ve%C5%BEi+me+za+sebe",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=To%C5%A1e+Proeski+Ve%C5%BEi+me+za+sebe",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: THE BEST OF  - Tose Proeski  - Vezi Me Za Sebe - ( Official Audio ) HD"
     },
     {
       "id": "HB123",
@@ -2696,18 +2940,20 @@
       "category": "2000e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=To%C5%A1e+Proeski+Poljsko+cvije%C4%87e"
+        "youtube_id": "AYJ8I6VP8UU",
+        "youtube_search": "https://www.youtube.com/results?search_query=To%C5%A1e+Proeski+Poljsko+cvije%C4%87e",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=To%C5%A1e+Proeski+Poljsko+cvije%C4%87e",
         "local": ""
       },
-      "notes": "Proveriti godinu"
+      "notes": "Proveriti godinu | YT candidate: Poljsko Cvijeće"
     },
     {
       "id": "HB124",
@@ -2718,18 +2964,20 @@
       "category": "2000e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=To%C5%A1e+Proeski+Srce+nije+kamen"
+        "youtube_id": "8mly9XvUFX4",
+        "youtube_search": "https://www.youtube.com/results?search_query=To%C5%A1e+Proeski+Srce+nije+kamen",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=To%C5%A1e+Proeski+Srce+nije+kamen",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Srce Nije Kamen"
     },
     {
       "id": "HB125",
@@ -2740,18 +2988,20 @@
       "category": "2000e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Massimo+Stranac+u+no%C4%87i"
+        "youtube_id": "ohJs835BdNE",
+        "youtube_search": "https://www.youtube.com/results?search_query=Massimo+Stranac+u+no%C4%87i",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Massimo+Stranac+u+no%C4%87i",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: STRANAC U NOĆI - MASSIMO SAVIĆ (1987)"
     },
     {
       "id": "HB126",
@@ -2762,18 +3012,20 @@
       "category": "2000e",
       "difficulty": "Srednje",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Urban+Mjesto+za+mene"
+        "youtube_id": "3_cID_KLR7A",
+        "youtube_search": "https://www.youtube.com/results?search_query=Urban+Mjesto+za+mene",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Urban+Mjesto+za+mene",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Mjesto Za Mene"
     },
     {
       "id": "HB127",
@@ -2784,18 +3036,20 @@
       "category": "2000e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Hladno+Pivo+Konobar"
+        "youtube_id": "y0JkWTou9B4",
+        "youtube_search": "https://www.youtube.com/results?search_query=Hladno+Pivo+Konobar",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Hladno+Pivo+Konobar",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: HLADNO PIVO - Konobar"
     },
     {
       "id": "HB128",
@@ -2806,18 +3060,20 @@
       "category": "2000e",
       "difficulty": "Srednje",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Edo+Maajka+Prikaze"
+        "youtube_id": "TemSfgIy5m8",
+        "youtube_search": "https://www.youtube.com/results?search_query=Edo+Maajka+Prikaze",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Edo+Maajka+Prikaze",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Edo Maajka - Prikaze"
     },
     {
       "id": "HB129",
@@ -2828,18 +3084,20 @@
       "category": "2010e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Dubioza+Kolektiv+Ka%C5%BEu"
+        "youtube_id": "FZZJeMKJV3M",
+        "youtube_search": "https://www.youtube.com/results?search_query=Dubioza+Kolektiv+Ka%C5%BEu",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Dubioza+Kolektiv+Ka%C5%BEu",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Dubioza Kolektiv \"Kažu\" (Official video)"
     },
     {
       "id": "HB130",
@@ -2850,18 +3108,20 @@
       "category": "2010e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=S.A.R.S.+Lutka"
+        "youtube_id": "E8Ms56gX-Tc",
+        "youtube_search": "https://www.youtube.com/results?search_query=S.A.R.S.+Lutka",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=S.A.R.S.+Lutka",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: S.A.R.S. - Lutka (Official video)"
     },
     {
       "id": "HB131",
@@ -2872,18 +3132,20 @@
       "category": "2010e",
       "difficulty": "Srednje",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Elemental+Iz+dana+u+dan"
+        "youtube_id": "olt1ERyqZCc",
+        "youtube_search": "https://www.youtube.com/results?search_query=Elemental+Iz+dana+u+dan",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Elemental+Iz+dana+u+dan",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Elemental - Iz dana u dan [Official Video]"
     },
     {
       "id": "HB132",
@@ -2894,18 +3156,20 @@
       "category": "2010e",
       "difficulty": "Srednje",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Bu%C4%8D+Kesidi+Nema+ljubavi+u+klubu"
+        "youtube_id": "CaZOa3KvfA0",
+        "youtube_search": "https://www.youtube.com/results?search_query=Bu%C4%8D+Kesidi+Nema+ljubavi+u+klubu",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Bu%C4%8D+Kesidi+Nema+ljubavi+u+klubu",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Buč Kesidi - Nema ljubavi u klubu"
     },
     {
       "id": "HB133",
@@ -2916,18 +3180,20 @@
       "category": "2010e",
       "difficulty": "Srednje",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Vojko+V+Ne+mo%C5%BEe"
+        "youtube_id": "fOEp1GiVsWs",
+        "youtube_search": "https://www.youtube.com/results?search_query=Vojko+V+Ne+mo%C5%BEe",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Vojko+V+Ne+mo%C5%BEe",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: VOJKO V - NE MOŽE (OFFICIAL VIDEO)"
     },
     {
       "id": "HB134",
@@ -2938,18 +3204,20 @@
       "category": "2020e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Konstrakta+In+corpore+sano"
+        "youtube_id": "0JNwlWbyj70",
+        "youtube_search": "https://www.youtube.com/results?search_query=Konstrakta+In+corpore+sano",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Konstrakta+In+corpore+sano",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: In Corpore Sano"
     },
     {
       "id": "HB135",
@@ -2960,18 +3228,20 @@
       "category": "2020e",
       "difficulty": "Srednje",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Zoster+Ko+je+jamio"
+        "youtube_id": "TeoXpRfbPDE",
+        "youtube_search": "https://www.youtube.com/results?search_query=Zoster+Ko+je+jamio",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Zoster+Ko+je+jamio",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Zoster \"Ko je jamio...\""
     },
     {
       "id": "HB136",
@@ -2982,18 +3252,20 @@
       "category": "2020e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Joker+Out+Carpe+Diem"
+        "youtube_id": "6y9S9RipcUY",
+        "youtube_search": "https://www.youtube.com/results?search_query=Joker+Out+Carpe+Diem",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Joker+Out+Carpe+Diem",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Joker Out - Carpe Diem (Official Video ESC 2023)"
     },
     {
       "id": "HB137",
@@ -3004,18 +3276,20 @@
       "category": "Film/TV",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Vampiri+Be-be"
+        "youtube_id": "7-ATIekuXGE",
+        "youtube_search": "https://www.youtube.com/results?search_query=Vampiri+Be-be",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Vampiri+Be-be",
         "local": ""
       },
-      "notes": "Mi nismo anđeli"
+      "notes": "Mi nismo anđeli | YT candidate: Be-Be"
     },
     {
       "id": "HB138",
@@ -3026,18 +3300,20 @@
       "category": "90e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Vampiri+Subota+uve%C4%8De"
+        "youtube_id": "bpnHqp9gvtI",
+        "youtube_search": "https://www.youtube.com/results?search_query=Vampiri+Subota+uve%C4%8De",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Vampiri+Subota+uve%C4%8De",
         "local": ""
       },
-      "notes": "Proveriti godinu"
+      "notes": "Proveriti godinu | YT candidate: Vampiri - Subota uveče 🕶"
     },
     {
       "id": "HB139",
@@ -3048,18 +3324,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Oliver+Mandi%C4%87+Ljuljaj+me+ne%C5%BEno"
+        "youtube_id": "4JVNrPe5hjU",
+        "youtube_search": "https://www.youtube.com/results?search_query=Oliver+Mandi%C4%87+Ljuljaj+me+ne%C5%BEno",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Oliver+Mandi%C4%87+Ljuljaj+me+ne%C5%BEno",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Oliver Mandic - Ljuljaj Me Nezno - ( Official Audio ) HD"
     },
     {
       "id": "HB140",
@@ -3070,18 +3348,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Oliver+Mandi%C4%87+Smejem+se+a+plakao+bih"
+        "youtube_id": "yQvr45GqG_s",
+        "youtube_search": "https://www.youtube.com/results?search_query=Oliver+Mandi%C4%87+Smejem+se+a+plakao+bih",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Oliver+Mandi%C4%87+Smejem+se+a+plakao+bih",
         "local": ""
       },
-      "notes": "Proveriti godinu"
+      "notes": "Proveriti godinu | YT candidate: Oliver Mandic -  Smejem Se , A Plakao Bih - ( Official Audio ) HD"
     },
     {
       "id": "HB141",
@@ -3092,18 +3372,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Oliver+Mandi%C4%87+Bobane"
+        "youtube_id": "uIrsK7LYCpA",
+        "youtube_search": "https://www.youtube.com/results?search_query=Oliver+Mandi%C4%87+Bobane",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Oliver+Mandi%C4%87+Bobane",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Oliver Mandic -  Bobane - ( Official Audio ) HD"
     },
     {
       "id": "HB142",
@@ -3114,18 +3396,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Bebi+Dol+Mustafa"
+        "youtube_id": "AiorMAUrmpY",
+        "youtube_search": "https://www.youtube.com/results?search_query=Bebi+Dol+Mustafa",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Bebi+Dol+Mustafa",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Bebi Dol - Mustafa"
     },
     {
       "id": "HB143",
@@ -3136,18 +3420,20 @@
       "category": "80e",
       "difficulty": "Srednje",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Bebi+Dol+Rudi"
+        "youtube_id": "gOEnZWwK2fE",
+        "youtube_search": "https://www.youtube.com/results?search_query=Bebi+Dol+Rudi",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Bebi+Dol+Rudi",
         "local": ""
       },
-      "notes": "Proveriti godinu"
+      "notes": "Proveriti godinu | YT candidate: Bebi Dol - Rudi - (Audio 1983) HD"
     },
     {
       "id": "HB144",
@@ -3158,18 +3444,20 @@
       "category": "80e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Dado+Topi%C4%87+i+Sla%C4%91ana+Milo%C5%A1evi%C4%87+Princeza"
+        "youtube_id": "8clQzLIHU-M",
+        "youtube_search": "https://www.youtube.com/results?search_query=Dado+Topi%C4%87+i+Sla%C4%91ana+Milo%C5%A1evi%C4%87+Princeza",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Dado+Topi%C4%87+i+Sla%C4%91ana+Milo%C5%A1evi%C4%87+Princeza",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Sladjana i Dado - Princeza (Negde izvan planeta) - (Audio 1984) HD"
     },
     {
       "id": "HB145",
@@ -3180,18 +3468,20 @@
       "category": "90e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Funky+G+Napravi%C4%87u+lom"
+        "youtube_id": "Fk7Nvmr8QIw",
+        "youtube_search": "https://www.youtube.com/results?search_query=Funky+G+Napravi%C4%87u+lom",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Funky+G+Napravi%C4%87u+lom",
         "local": ""
       },
-      "notes": "Proveriti godinu"
+      "notes": "Proveriti godinu | YT candidate: Funky G - Napraviću lom (Official Audio)"
     },
     {
       "id": "HB146",
@@ -3202,18 +3492,20 @@
       "category": "90e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Funky+G+Samo+u+snu"
+        "youtube_id": "TheNns0C6l0",
+        "youtube_search": "https://www.youtube.com/results?search_query=Funky+G+Samo+u+snu",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Funky+G+Samo+u+snu",
         "local": ""
       },
-      "notes": "Proveriti godinu"
+      "notes": "Proveriti godinu | YT candidate: Funky G - Samo u snu (Official Audio)"
     },
     {
       "id": "HB147",
@@ -3224,18 +3516,20 @@
       "category": "90e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Beat+Street+Opsesija"
+        "youtube_id": "pYypuHPHPKg",
+        "youtube_search": "https://www.youtube.com/results?search_query=Beat+Street+Opsesija",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Beat+Street+Opsesija",
         "local": ""
       },
-      "notes": "Proveriti godinu"
+      "notes": "Proveriti godinu | YT candidate: Opsesija"
     },
     {
       "id": "HB148",
@@ -3246,18 +3540,20 @@
       "category": "90e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Boris+Novkovi%C4%87+Tamara"
+        "youtube_id": "ZbBTLfy4FYE",
+        "youtube_search": "https://www.youtube.com/results?search_query=Boris+Novkovi%C4%87+Tamara",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Boris+Novkovi%C4%87+Tamara",
         "local": ""
       },
-      "notes": "Proveriti godinu"
+      "notes": "Proveriti godinu | YT candidate: BORIS NOVKOVIĆ - KUDA IDU IZGUBLJENE DJEVOJKE (TAMARA)"
     },
     {
       "id": "HB149",
@@ -3268,18 +3564,20 @@
       "category": "90e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Dr+Iggy+O%C4%8Di+boje+duge"
+        "youtube_id": "H24JyRimNCk",
+        "youtube_search": "https://www.youtube.com/results?search_query=Dr+Iggy+O%C4%8Di+boje+duge",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Dr+Iggy+O%C4%8Di+boje+duge",
         "local": ""
       },
-      "notes": ""
+      "notes": "YT candidate: Dr IggY - Oci boje duge (Official video 1995)"
     },
     {
       "id": "HB150",
@@ -3290,18 +3588,20 @@
       "category": "90e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Moby+Dick+Kralj+kokaina"
+        "youtube_id": "dkdq4fjW0U4",
+        "youtube_search": "https://www.youtube.com/results?search_query=Moby+Dick+Kralj+kokaina",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Moby+Dick+Kralj+kokaina",
         "local": ""
       },
-      "notes": "Proveriti godinu"
+      "notes": "Proveriti godinu | YT candidate: Kralj Kokaina"
     },
     {
       "id": "HB151",
@@ -3312,18 +3612,20 @@
       "category": "90e",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Twins+Pla%C4%8Dem"
+        "youtube_id": "cWJUk65EnQM",
+        "youtube_search": "https://www.youtube.com/results?search_query=Twins+Pla%C4%8Dem",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Twins+Pla%C4%8Dem",
         "local": ""
       },
-      "notes": "Proveriti godinu"
+      "notes": "Proveriti godinu | YT candidate: The Front Bottoms - Twin Size Mattress (Official)"
     },
     {
       "id": "HB152",
@@ -3334,18 +3636,20 @@
       "category": "Film/TV",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Ko+to+tamo+peva+Za+Beograd"
+        "youtube_id": "Obo9afw7AZw",
+        "youtube_search": "https://www.youtube.com/results?search_query=Ko+to+tamo+peva+Za+Beograd",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Ko+to+tamo+peva+Za+Beograd",
         "local": ""
       },
-      "notes": "Film godina"
+      "notes": "Film godina | YT candidate: Za Beograd - Ko To Tamo Peva (Cijela Pjesma)"
     },
     {
       "id": "HB153",
@@ -3356,18 +3660,20 @@
       "category": "Film/TV",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Balkan+ekspres+Balkan+ekspres"
+        "youtube_id": "JkgMkZz71cw",
+        "youtube_search": "https://www.youtube.com/results?search_query=Balkan+ekspres+Balkan+ekspres",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Balkan+ekspres+Balkan+ekspres",
         "local": ""
       },
-      "notes": "Film godina"
+      "notes": "Film godina | YT candidate: Gramatik - Balkan Express"
     },
     {
       "id": "HB154",
@@ -3378,18 +3684,20 @@
       "category": "Film/TV",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Vru%C4%87+vetar+A+sad+adio"
+        "youtube_id": "m9kjSv0p660",
+        "youtube_search": "https://www.youtube.com/results?search_query=Vru%C4%87+vetar+A+sad+adio",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Vru%C4%87+vetar+A+sad+adio",
         "local": ""
       },
-      "notes": "Serija godina"
+      "notes": "Serija godina | YT candidate: Oliver Dragojević: A sad adio (Vruć vetar, 1980)"
     },
     {
       "id": "HB155",
@@ -3400,18 +3708,20 @@
       "category": "Film/TV",
       "difficulty": "Srednje",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Grlom+u+jagode+Tema"
+        "youtube_id": "g6hodGbt_lA",
+        "youtube_search": "https://www.youtube.com/results?search_query=Grlom+u+jagode+Tema",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Grlom+u+jagode+Tema",
         "local": ""
       },
-      "notes": "Serija godina"
+      "notes": "Serija godina | YT candidate: Zoran Simjanović ‎- Grlom U Jagode"
     },
     {
       "id": "HB156",
@@ -3422,18 +3732,20 @@
       "category": "Film/TV",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Bolji+%C5%BEivot+Tema"
+        "youtube_id": "rULXUMDIkgU",
+        "youtube_search": "https://www.youtube.com/results?search_query=Bolji+%C5%BEivot+Tema",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Bolji+%C5%BEivot+Tema",
         "local": ""
       },
-      "notes": "Serija godina"
+      "notes": "Serija godina | YT candidate: Bolji život - tema"
     },
     {
       "id": "HB157",
@@ -3444,18 +3756,20 @@
       "category": "Film/TV",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Otpisani+Tema"
+        "youtube_id": "x4dY4o1WaSk",
+        "youtube_search": "https://www.youtube.com/results?search_query=Otpisani+Tema",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Otpisani+Tema",
         "local": ""
       },
-      "notes": "Serija godina"
+      "notes": "Serija godina | YT candidate: Muzika iz serijala \"Povratak Otpisanih\""
     },
     {
       "id": "HB158",
@@ -3466,18 +3780,20 @@
       "category": "Film/TV",
       "difficulty": "Srednje",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Povratak+otpisanih+Tema"
+        "youtube_id": "x4dY4o1WaSk",
+        "youtube_search": "https://www.youtube.com/results?search_query=Povratak+otpisanih+Tema",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Povratak+otpisanih+Tema",
         "local": ""
       },
-      "notes": "Serija godina"
+      "notes": "Serija godina | YT candidate: Muzika iz serijala \"Povratak Otpisanih\""
     },
     {
       "id": "HB159",
@@ -3488,18 +3804,20 @@
       "category": "Film/TV",
       "difficulty": "Srednje",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Nacionalna+klasa+Flojd"
+        "youtube_id": "E9Ztn5Fa_O4",
+        "youtube_search": "https://www.youtube.com/results?search_query=Nacionalna+klasa+Flojd",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Nacionalna+klasa+Flojd",
         "local": ""
       },
-      "notes": "Film godina"
+      "notes": "Film godina | YT candidate: Dado Topic -  Floyd (iz filma   Nacionalna Klasa)"
     },
     {
       "id": "HB160",
@@ -3510,18 +3828,20 @@
       "category": "Film/TV",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Sre%C4%87ni+ljudi+Tema"
+        "youtube_id": "K5GsNOOlqEs",
+        "youtube_search": "https://www.youtube.com/results?search_query=Sre%C4%87ni+ljudi+Tema",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Sre%C4%87ni+ljudi+Tema",
         "local": ""
       },
-      "notes": "Serija godina"
+      "notes": "Serija godina | YT candidate: Ekstra Nena i Boba Stefanović - Srećni ljudi"
     },
     {
       "id": "HB161",
@@ -3532,18 +3852,20 @@
       "category": "Film/TV",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Porodi%C4%8Dno+blago+Tema"
+        "youtube_id": "VTdJjuzWkHg",
+        "youtube_search": "https://www.youtube.com/results?search_query=Porodi%C4%8Dno+blago+Tema",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Porodi%C4%8Dno+blago+Tema",
         "local": ""
       },
-      "notes": "Serija godina"
+      "notes": "Serija godina | YT candidate: Zeljko Samardzic - Porodicno blago"
     },
     {
       "id": "HB162",
@@ -3554,18 +3876,20 @@
       "category": "Film/TV",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Vrati%C4%87e+se+rode+Tema"
+        "youtube_id": "SGUIMiv1G7I",
+        "youtube_search": "https://www.youtube.com/results?search_query=Vrati%C4%87e+se+rode+Tema",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Vrati%C4%87e+se+rode+Tema",
         "local": ""
       },
-      "notes": "Serija godina"
+      "notes": "Serija godina | YT candidate: Bajaga i Losa - Vratice se rode - (Official Video)"
     },
     {
       "id": "HB163",
@@ -3576,18 +3900,20 @@
       "category": "Film/TV",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Montevideo+Pukni+zoro"
+        "youtube_id": "qjTTqNb49wk",
+        "youtube_search": "https://www.youtube.com/results?search_query=Montevideo+Pukni+zoro",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Montevideo+Pukni+zoro",
         "local": ""
       },
-      "notes": "Film godina"
+      "notes": "Film godina | YT candidate: Magnifico - Pukni zoro (instrumental)"
     },
     {
       "id": "HB164",
@@ -3598,18 +3924,20 @@
       "category": "Film/TV",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Kamiond%C5%BEije+Oj%2C+oj%2C+oj%2C+kalu%C4%91ere"
+        "youtube_id": "1LsuN_A9aUg",
+        "youtube_search": "https://www.youtube.com/results?search_query=Kamiond%C5%BEije+Oj%2C+oj%2C+oj%2C+kalu%C4%91ere",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Kamiond%C5%BEije+Oj%2C+oj%2C+oj%2C+kalu%C4%91ere",
         "local": ""
       },
-      "notes": "Kamiondžije / pesma poznata kao 'Oj kaluđere nauči me'"
+      "notes": "Kamiondžije / pesma poznata kao 'Oj kaluđere nauči me' | YT candidate: Kaluđeru moj - Snežana Djurišić"
     },
     {
       "id": "HB165",
@@ -3620,18 +3948,20 @@
       "category": "Film/TV",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Tesna+ko%C5%BEa+Tema"
+        "youtube_id": "BHx2YeYq3v4",
+        "youtube_search": "https://www.youtube.com/results?search_query=Tesna+ko%C5%BEa+Tema",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Tesna+ko%C5%BEa+Tema",
         "local": ""
       },
-      "notes": "Film godina"
+      "notes": "Film godina | YT candidate: Boris Bizetic - Tesna koza - (Auddio 1987)"
     },
     {
       "id": "HB166",
@@ -3642,18 +3972,20 @@
       "category": "Film/TV",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Slo%C5%BEna+bra%C4%87a+Tema"
+        "youtube_id": "hMN9A1Vlb3Y",
+        "youtube_search": "https://www.youtube.com/results?search_query=Slo%C5%BEna+bra%C4%87a+Tema",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Slo%C5%BEna+bra%C4%87a+Tema",
         "local": ""
       },
-      "notes": "Serija godina"
+      "notes": "Serija godina | YT candidate: Ostavljam Te Zeno"
     },
     {
       "id": "HB167",
@@ -3664,18 +3996,20 @@
       "category": "Film/TV",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Otvorena+vrata+Tema"
+        "youtube_id": "rdhbnTkZQhw",
+        "youtube_search": "https://www.youtube.com/results?search_query=Otvorena+vrata+Tema",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Otvorena+vrata+Tema",
         "local": ""
       },
-      "notes": "Serija godina"
+      "notes": "Serija godina | YT candidate: Bajaga i Instruktori - Otvorena vrata (Official lyric video 2020)"
     },
     {
       "id": "HB168",
@@ -3686,18 +4020,20 @@
       "category": "Film/TV",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Zona+Zamfirova+Tema"
+        "youtube_id": "jj_5aldaiqI",
+        "youtube_search": "https://www.youtube.com/results?search_query=Zona+Zamfirova+Tema",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Zona+Zamfirova+Tema",
         "local": ""
       },
-      "notes": "Film godina"
+      "notes": "Film godina | YT candidate: Zona Zamfirova"
     },
     {
       "id": "HB169",
@@ -3708,18 +4044,20 @@
       "category": "Film/TV",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Crni+Gruja+Tema"
+        "youtube_id": "tPz105l5YBg",
+        "youtube_search": "https://www.youtube.com/results?search_query=Crni+Gruja+Tema",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Crni+Gruja+Tema",
         "local": ""
       },
-      "notes": "Serija godina"
+      "notes": "Serija godina | YT candidate: Crni Gruja - Muzika"
     },
     {
       "id": "HB170",
@@ -3730,18 +4068,20 @@
       "category": "Film/TV",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Sivi+dom+Na+zadnjem+sjedi%C5%A1tu+moga+auta"
+        "youtube_id": "5XdJtSwxhUE",
+        "youtube_search": "https://www.youtube.com/results?search_query=Sivi+dom+Na+zadnjem+sjedi%C5%A1tu+moga+auta",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Sivi+dom+Na+zadnjem+sjedi%C5%A1tu+moga+auta",
         "local": ""
       },
-      "notes": "Serija godina / proveriti izvođača"
+      "notes": "Serija godina / proveriti izvođača | YT candidate: Sivi Dom New Version"
     },
     {
       "id": "HB171",
@@ -3752,18 +4092,20 @@
       "category": "Film/TV",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=%C5%BDikina+dinastija+Tema"
+        "youtube_id": "k6LQE4-29T4",
+        "youtube_search": "https://www.youtube.com/results?search_query=%C5%BDikina+dinastija+Tema",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=%C5%BDikina+dinastija+Tema",
         "local": ""
       },
-      "notes": "Film/serijal godina"
+      "notes": "Film/serijal godina | YT candidate: Žikina dinastija"
     },
     {
       "id": "HB172",
@@ -3774,18 +4116,20 @@
       "category": "Film/TV",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Policajac+sa+Petlovog+brda+Tema"
+        "youtube_id": "P7dFc_XVq4c",
+        "youtube_search": "https://www.youtube.com/results?search_query=Policajac+sa+Petlovog+brda+Tema",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Policajac+sa+Petlovog+brda+Tema",
         "local": ""
       },
-      "notes": "Serija/film godina"
+      "notes": "Serija/film godina | YT candidate: Policajac sa petlovog brda - Muzika"
     },
     {
       "id": "HB173",
@@ -3796,18 +4140,20 @@
       "category": "Film/TV",
       "difficulty": "Srednje",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Varljivo+leto+%2768+Tema"
+        "youtube_id": "1fUt7UqT1qU",
+        "youtube_search": "https://www.youtube.com/results?search_query=Varljivo+leto+%2768+Tema",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Varljivo+leto+%2768+Tema",
         "local": ""
       },
-      "notes": "Film godina"
+      "notes": "Film godina | YT candidate: Jadan je otac koji ima ovakvog potomka | Varljivo leto"
     },
     {
       "id": "HB174",
@@ -3818,18 +4164,20 @@
       "category": "Film/TV",
       "difficulty": "Lako",
       "clip": {
-        "type": "none",
+        "type": "youtube",
         "local": "",
         "spotify_uri": "",
-        "youtube_id": "",
-        "youtube_search": "https://www.youtube.com/results?search_query=Maratonci+tr%C4%8De+po%C4%8Dasni+krug+Tema"
+        "youtube_id": "HWmaZkjUHq0",
+        "youtube_search": "https://www.youtube.com/results?search_query=Maratonci+tr%C4%8De+po%C4%8Dasni+krug+Tema",
+        "youtube_start": 0,
+        "youtube_end": 0
       },
       "full": {
         "spotify_uri": "",
         "youtube_url": "https://www.youtube.com/results?search_query=Maratonci+tr%C4%8De+po%C4%8Dasni+krug+Tema",
         "local": ""
       },
-      "notes": "Film godina"
+      "notes": "Film godina | YT candidate: Zoran Simjanovic - Maratonci trce pocasni krug - (Audio 2007) HD"
     }
   ]
 }

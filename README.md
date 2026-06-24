@@ -1,38 +1,34 @@
-# Hitster Balkan App — Option C MVP
+# Hitster Balkan — YouTube hidden player MVP
 
-Ovo je statički prototip aplikacije za privatni Hitster-style špil.
+Ima:
+- Direktni QR mode: `?deck=balkan&id=HB001`
+- Shuffle mode: `?deck=balkan&mode=shuffle`
+- Hidden YouTube iframe player
+- Autoplay pokušaj čim se karta učita
+- Fallback `Tap to start` ako browser blokira autoplay
+- `Reveal`, `Replay`, `Next`
 
-## Šta radi sada
+## Važno
 
-- Učitava deck iz `data/balkan.json`
-- Koristi stabilne ID-jeve `HB001`–`HB174`
-- URL format:
-  - `index.html?deck=balkan&id=HB001`
-- Ekran prvo prikazuje samo logo i Play/Reveal
-- Reveal prikazuje izvođača, pesmu i godinu
-- Audio izvori su prazni za sada, ali model podataka već podržava:
-  - lokalni audio
-  - Spotify URI
-  - YouTube video ID
-  - YouTube fallback pretragu
+Aplikacija NE može da pusti pesmu iz YouTube search linka. Mora da postoji `youtube_id`.
 
-## Kako se dodaje novi špil
+Primer u `data/balkan.json`:
 
-1. Napravi novi JSON, npr. `data/kids.json`
-2. Dodaj ga u `data/decks.json`
-3. Koristi ID-jeve kao `KD001`, `KD002`, ...
+```json
+"clip": {
+  "type": "youtube",
+  "youtube_id": "abc123",
+  "youtube_start": 0,
+  "youtube_end": 0
+}
+```
 
-## Kako će raditi kasnije
+## Popunjavanje YouTube ID-jeva
 
-Kada dodamo izvore:
-- Ako karta ima `clip.type = "spotify"`, aplikacija će koristiti Spotify Web Playback SDK.
-- Ako karta ima `clip.type = "youtube"`, koristiće YouTube IFrame API.
-- Ako karta ima `clip.type = "local"`, pustiće lokalni audio fajl.
+```bash
+pip install yt-dlp
+python tools/fill_youtube_ids.py
+```
 
-QR kodovi treba da vode na stabilne URL-ove, npr:
-`https://tvoj-domen.no/index.html?deck=balkan&id=HB001`
-
-Kasnije se URL može prebaciti na čistiji oblik:
-`https://tvoj-domen.no/play/balkan/HB001`
-
-Važno: QR ne treba vezivati direktno za Spotify/YouTube, nego za naše stabilne ID-jeve.
+Skript ne skida pesme. Samo traži prvi YouTube rezultat i upisuje `youtube_id`.
+Posle toga ručno proveri rezultate, jer prvi rezultat nije uvek prava verzija.
